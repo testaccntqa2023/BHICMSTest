@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite parallel="false" name="SC-Integration UI">
+	<listeners>
+		<listener class-name="com.bhicmspkg.Utility.Reporting" />
+</listeners>
+  <test name="RegressionTest_UI"   > <!--  Major UI section-->
+    <classes>
+    <class name="com.bhicmspkg.Tests.UIMenuTest"/>
+     </classes>
+  </test> 
+</suite> <!-- Suite -->

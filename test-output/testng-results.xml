@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="12" passed="12" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2024-06-13T16:45:43 IST" name="Default suite" finished-at="2024-06-13T16:47:50 IST" duration-ms="126968">
+    <groups>
+    </groups>
+    <test started-at="2024-06-13T16:45:43 IST" name="Default test" finished-at="2024-06-13T16:47:50 IST" duration-ms="126968">
+      <class name="com.bhicmspkg.Tests.WebpageloadTimeTest">
+        <test-method is-config="true" signature="Launchbrowser()[pri:0, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:45:43 IST" name="Launchbrowser" finished-at="2024-06-13T16:45:49 IST" duration-ms="5509" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Launchbrowser -->
+        <test-method is-config="true" signature="Login()[pri:0, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:45:49 IST" name="Login" finished-at="2024-06-13T16:45:56 IST" duration-ms="6975" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Login -->
+        <test-method signature="CheckLoadTime_HomePage()[pri:1, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:45:56 IST" name="CheckLoadTime_HomePage" finished-at="2024-06-13T16:45:58 IST" duration-ms="2239" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CheckLoadTime_HomePage -->
+        <test-method is-config="true" signature="Logout()[pri:0, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:45:58 IST" name="Logout" finished-at="2024-06-13T16:46:01 IST" duration-ms="3052" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Logout -->
+        <test-method is-config="true" signature="Login()[pri:0, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:46:01 IST" name="Login" finished-at="2024-06-13T16:46:07 IST" duration-ms="6142" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Login -->
+        <test-method signature="CheckLoadTime_PurchaseOrder()[pri:2, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:46:07 IST" name="CheckLoadTime_PurchaseOrder" finished-at="2024-06-13T16:46:09 IST" duration-ms="2280" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CheckLoadTime_PurchaseOrder -->
+        <test-method is-config="true" signature="Logout()[pri:0, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:46:09 IST" name="Logout" finished-at="2024-06-13T16:46:13 IST" duration-ms="3223" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Logout -->
+        <test-method is-config="true" signature="Login()[pri:0, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:46:13 IST" name="Login" finished-at="2024-06-13T16:46:18 IST" duration-ms="5121" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Login -->
+        <test-method signature="CheckLoadTime_PurchaseBill()[pri:3, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:46:18 IST" name="CheckLoadTime_PurchaseBill" finished-at="2024-06-13T16:46:19 IST" duration-ms="993" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CheckLoadTime_PurchaseBill -->
+        <test-method is-config="true" signature="Logout()[pri:0, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:46:19 IST" name="Logout" finished-at="2024-06-13T16:46:22 IST" duration-ms="3131" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Logout -->
+        <test-method is-config="true" signature="Login()[pri:0, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:46:22 IST" name="Login" finished-at="2024-06-13T16:46:27 IST" duration-ms="5537" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Login -->
+        <test-method signature="CheckLoadTime_MaterialRequisition()[pri:4, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:46:27 IST" name="CheckLoadTime_MaterialRequisition" finished-at="2024-06-13T16:46:28 IST" duration-ms="721" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CheckLoadTime_MaterialRequisition -->
+        <test-method is-config="true" signature="Logout()[pri:0, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:46:28 IST" name="Logout" finished-at="2024-06-13T16:46:31 IST" duration-ms="2835" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Logout -->
+        <test-method is-config="true" signature="Login()[pri:0, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:46:31 IST" name="Login" finished-at="2024-06-13T16:46:36 IST" duration-ms="5095" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Login -->
+        <test-method signature="CheckLoadTime_Itemestimation()[pri:5, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:46:36 IST" name="CheckLoadTime_Itemestimation" finished-at="2024-06-13T16:46:37 IST" duration-ms="765" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CheckLoadTime_Itemestimation -->
+        <test-method is-config="true" signature="Logout()[pri:0, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:46:37 IST" name="Logout" finished-at="2024-06-13T16:46:40 IST" duration-ms="2862" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Logout -->
+        <test-method is-config="true" signature="Login()[pri:0, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:46:40 IST" name="Login" finished-at="2024-06-13T16:46:45 IST" duration-ms="5307" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Login -->
+        <test-method signature="CheckLoadTime_QuotationGenerationList()[pri:6, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:46:45 IST" name="CheckLoadTime_QuotationGenerationList" finished-at="2024-06-13T16:46:47 IST" duration-ms="2090" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CheckLoadTime_QuotationGenerationList -->
+        <test-method is-config="true" signature="Logout()[pri:0, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:46:47 IST" name="Logout" finished-at="2024-06-13T16:46:50 IST" duration-ms="2799" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Logout -->
+        <test-method is-config="true" signature="Login()[pri:0, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:46:50 IST" name="Login" finished-at="2024-06-13T16:46:55 IST" duration-ms="4965" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Login -->
+        <test-method signature="CheckLoadTime_QuotationGeneration_View()[pri:7, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:46:55 IST" name="CheckLoadTime_QuotationGeneration_View" finished-at="2024-06-13T16:46:56 IST" duration-ms="1514" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CheckLoadTime_QuotationGeneration_View -->
+        <test-method is-config="true" signature="Logout()[pri:0, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:46:56 IST" name="Logout" finished-at="2024-06-13T16:46:59 IST" duration-ms="2786" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Logout -->
+        <test-method is-config="true" signature="Login()[pri:0, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:46:59 IST" name="Login" finished-at="2024-06-13T16:47:05 IST" duration-ms="6067" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Login -->
+        <test-method signature="CheckLoadTime_QuotationGeneration_Edit()[pri:8, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:47:05 IST" name="CheckLoadTime_QuotationGeneration_Edit" finished-at="2024-06-13T16:47:07 IST" duration-ms="2039" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CheckLoadTime_QuotationGeneration_Edit -->
+        <test-method is-config="true" signature="Logout()[pri:0, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:47:07 IST" name="Logout" finished-at="2024-06-13T16:47:10 IST" duration-ms="3152" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Logout -->
+        <test-method is-config="true" signature="Login()[pri:0, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:47:10 IST" name="Login" finished-at="2024-06-13T16:47:16 IST" duration-ms="5421" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Login -->
+        <test-method signature="CheckLoadTime_DayBook()[pri:9, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:47:16 IST" name="CheckLoadTime_DayBook" finished-at="2024-06-13T16:47:18 IST" duration-ms="1956" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CheckLoadTime_DayBook -->
+        <test-method is-config="true" signature="Logout()[pri:0, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:47:18 IST" name="Logout" finished-at="2024-06-13T16:47:21 IST" duration-ms="2794" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Logout -->
+        <test-method is-config="true" signature="Login()[pri:0, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:47:21 IST" name="Login" finished-at="2024-06-13T16:47:26 IST" duration-ms="5413" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Login -->
+        <test-method signature="CheckLoadTime_WarehouseReceipt()[pri:10, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:47:26 IST" name="CheckLoadTime_WarehouseReceipt" finished-at="2024-06-13T16:47:27 IST" duration-ms="1033" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CheckLoadTime_WarehouseReceipt -->
+        <test-method is-config="true" signature="Logout()[pri:0, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:47:27 IST" name="Logout" finished-at="2024-06-13T16:47:30 IST" duration-ms="2820" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Logout -->
+        <test-method is-config="true" signature="Login()[pri:0, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:47:30 IST" name="Login" finished-at="2024-06-13T16:47:35 IST" duration-ms="4935" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Login -->
+        <test-method signature="CheckLoadTime_WarehouseDespatch()[pri:11, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:47:35 IST" name="CheckLoadTime_WarehouseDespatch" finished-at="2024-06-13T16:47:36 IST" duration-ms="931" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CheckLoadTime_WarehouseDespatch -->
+        <test-method is-config="true" signature="Logout()[pri:0, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:47:36 IST" name="Logout" finished-at="2024-06-13T16:47:39 IST" duration-ms="3161" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Logout -->
+        <test-method is-config="true" signature="Login()[pri:0, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:47:39 IST" name="Login" finished-at="2024-06-13T16:47:44 IST" duration-ms="4880" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Login -->
+        <test-method signature="CheckLoadTime_SubcontractorQuotation()[pri:12, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:47:44 IST" name="CheckLoadTime_SubcontractorQuotation" description="Load Time of subcontractor Quotation" finished-at="2024-06-13T16:47:46 IST" duration-ms="2741" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CheckLoadTime_SubcontractorQuotation -->
+        <test-method is-config="true" signature="Logout()[pri:0, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:47:46 IST" name="Logout" finished-at="2024-06-13T16:47:49 IST" duration-ms="2880" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Logout -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:47:49 IST" name="teardown" finished-at="2024-06-13T16:47:50 IST" duration-ms="756" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- com.bhicmspkg.Tests.WebpageloadTimeTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

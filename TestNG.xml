@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite parallel="false"  name="BHI_AGAG_CMS">
+<listeners>
+		<listener class-name="com.bhicmspkg.Utility.Reporting" />
+</listeners>
+ <test name="RegressionTest_AGAG-CMS"  enabled="false"  > <!--  Major functionalities section-->
+    <classes>
+    <!--
+     <class name="com.bhicmspkg.Tests.CompanycreationTest"/>
+      <class name="com.bhicmspkg.Tests.UserCreationTest"/>
+     <class name="com.bhicmspkg.Tests.ClientCreationTest"/>
+      <class name="com.bhicmspkg.Tests.CreateProjectTest"/> 
+     <class name="com.bhicmspkg.Tests.BankTest"/>
+     <class name="com.bhicmspkg.Tests.CashbalanceTest"/>
+       <class name="com.bhicmspkg.Tests.PurchaseItemMasterTest"/>
+        <class name="com.bhicmspkg.Tests.VendorTest"/>
+      -->
+        <class name="com.bhicmspkg.Tests.PurchaseTest"/>
+         <class name="com.bhicmspkg.Tests.PurchaseReturnTest"/>
+       <class name="com.bhicmspkg.Tests.DailyExpenseTest"/>
+       <class name="com.bhicmspkg.Tests.DaybookTest"/>
+       <class name="com.bhicmspkg.Tests.ValidationTestVndrRptDaybookvndrpaymnt"/> 
+        <class name="com.bhicmspkg.Tests.SubcontractorTest"/>
+        <class name="com.bhicmspkg.Tests.LabourReportTest"/>
+        <class name="com.bhicmspkg.Tests.WharehouseTest_pmwbwrwd"/>
+       <class name="com.bhicmspkg.Tests.SalesTest"/>
+       <class name="com.bhicmspkg.Tests.SubcontractorlbrTest"/>
+           <class name="com.bhicmspkg.Tests.VendorReportValidations"/>
+          <class name="com.bhicmspkg.Tests.VendorPaymentDaybookReportValidationTest"/>
+          <class name="com.bhicmspkg.Tests.SubcontractorReportTest"/>
+          <class name="com.bhicmspkg.Tests.ProjectReportTest"/>
+          <class name="com.bhicmspkg.Tests.SubcontractorLabourReportTest"/>
+          <class name="com.bhicmspkg.Tests.DaybookReportTest"/>
+          <class name="com.bhicmspkg.Tests.FinancialReportTest"/>
+          <class name="com.bhicmspkg.Tests.DaybookTr_ReportValidationdaybokvndrpjtTest"/>
+       
+         
+    </classes>
+  </test> <!-- Test -->
+   <test name="RegressionTest_Delete"  enabled="false"    > <!--  Major functionalities section-->
+    <classes>
+    <class name="com.bhicmspkg.Tests.DeleteSubcontractorPaymentTest"/>
+    <class name="com.bhicmspkg.Tests.DeleteVendorPaymentTest"/>
+    <class name="com.bhicmspkg.Tests.DeleteLabourReportTest"/> 
+    <class name="com.bhicmspkg.Tests.DeleteDaybooktransctionTest"/>
+    <class name="com.bhicmspkg.Tests.DeleteDailyExpenseTest"/>
+    <class name="com.bhicmspkg.Tests.DeletePurchaseBillsandOrdersTest"/>
+    <class name="com.bhicmspkg.Tests.DeleteProject"/>
+     </classes>
+  </test>                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 
+    <!-- Test -->
+   <test name="RegressionTest_UI" enabled="false" > <!--  Major UI section-->
+    <classes>
+    <class name="com.bhicmspkg.Tests.UIMenuTest"/>
+     </classes>
+  </test> 
+  
+  <test name="RegressionTest_DeleteLog"   enabled="false"> <!--  Major UI section-->
+    <classes>
+    <class name="com.bhicmspkg.Tests.DeleteLogTest"/>
+     </classes>
+  </test> 
+  
+  
+  
+   <test name="RegressionTest_Report validation"  enabled="false"  > <!--  Major functionalities section-->
+    <classes>
+     
+   <!--  <class name="com.bhicmspkg.Tests.SubcontractorTest"/>
+     <class name="com.bhicmspkg.Tests.SubcontractorlbrTest"/>
+     <class name="com.bhicmspkg.Tests.VendorTest"/>
+     <class name="com.bhicmspkg.Tests.DaybookTest"/> --> 
+     <class name="com.bhicmspkg.Tests.SubcontractorReportTest"/>
+     <class name="com.bhicmspkg.Tests.SubcontractorLabourReportTest"/> 
+     <class name="com.bhicmspkg.Tests.VendorReportValidations"/>
+     <class name="com.bhicmspkg.Tests.ProjectReportTest"/>
+     <class name="com.bhicmspkg.Tests.VendorPaymentDaybookReportValidationTest"/>
+     <class name="com.bhicmspkg.Tests.ValidationTestDaybooktransactionsReport"/>
+     <class name="com.bhicmspkg.Tests.ValidationTest_subcontractorPaymntReport"/>
+     <class name="com.bhicmspkg.Tests.ValidationTestVndrRptDaybookvndrpaymnt"/>
+     <class name="com.bhicmspkg.Tests.DaybookTr_ReportValidationdaybokvndrpjtTest"/>
+     
+  
+     </classes>
+  </test>
+  
+   <test name="RegressionTest_AGAG-CMS" enabled="false"> <!--  Major functionalities section-->
+    <classes>
+    <!--   <class name="com.bhicmspkg.Tests.MastersalesTest"/>
+     <class name="com.bhicmspkg.Tests.ReportDownloadTest"/>
+     <class name="com.bhicmspkg.Tests.MastersalesTest"/>
+        <class name="com.bhicmspkg.Tests.Sales_QuotationGeneratorTest"/>-->
+     <class name="com.bhicmspkg.Tests.PurchaseItemMasterTest"/>
+     
+    </classes>
+  </test> <!--  <class name="com.bhicmspkg.Tests."/> Test -->
+   <test name="RegressionTest_AGAG-CMS" enabled="false" > <!--  Major functionalities section-->
+    <classes>
+    <class name="com.bhicmspkg.Tests.CompanycreationTest"/>
+      <class name="com.bhicmspkg.Tests.UserCreationTest"/>
+     <class name="com.bhicmspkg.Tests.ClientCreationTest"/>
+      <class name="com.bhicmspkg.Tests.VendorTest"/>
+      <class name="com.bhicmspkg.Tests.CreateProjectTest"/>-->
+    </classes>
+  </test> <!--  <class name="com.bhicmspkg.Tests."/> Test -->
+  
+ 
+  
+</suite> <!-- Suite -->

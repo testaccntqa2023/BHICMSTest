@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite parallel="false" name="SC-Integration Webpageloadtime">
+	<listeners>
+		<listener class-name="com.bhicmspkg.Utility.Reporting" />
+</listeners>
+   <test name=" RegressionTest_LoadTime" > 
+    <classes>
+    <class name="com.bhicmspkg.Tests.WebpageloadTimeTest"/>
+     </classes>
+  </test> 
+</suite> <!-- Suite -->

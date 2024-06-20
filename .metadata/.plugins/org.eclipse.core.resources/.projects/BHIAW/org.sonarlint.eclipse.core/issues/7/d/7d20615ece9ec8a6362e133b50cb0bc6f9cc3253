@@ -1,0 +1,18 @@
+
+Š	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(‹´ÈÁøÿÿÿÿHœRMINORZ
+CODE_SMELL
+a
+java:S3416"5Update this logger to use "ReportDownloadPage.class".(¶µà©HRMINORZ
+CODE_SMELL
+
+java:S4144È"kUpdate this method so that its implementation is not identical to "seldaybooktranstype_credit" on line 195.(Ø›€ŸşÿÿÿÿHRMAJORZ
+CODE_SMELL
+m	java:S125¢"<This block of commented-out lines of code should be removed.(Ë¼š±øÿÿÿÿH RMAJORZ
+CODE_SMELL
+h	java:S125©"<This block of commented-out lines of code should be removed.(ÙÅ´ØH¡RMAJORZ
+CODE_SMELL
+m	java:S125¡"<This block of commented-out lines of code should be removed.(è‚ÇçşÿÿÿÿH¢RMAJORZ
+CODE_SMELL
+v
+java:S1128"ERemove this unused import 'com.bhicmspkg.Helper.Dateselectionhelper'.(ßŸÀüÿÿÿÿH£RMINORZ
+CODE_SMELL

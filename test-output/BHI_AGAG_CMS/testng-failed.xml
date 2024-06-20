@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [BHI_AGAG_CMS]">
+  <listeners>
+    <listener class-name="com.bhicmspkg.Utility.Reporting"/>
+  </listeners>
+  <test thread-count="5" name="RegressionTest_LoadTime(failed)">
+    <classes>
+      <class name="com.bhicmspkg.Tests.WebpageloadTimeTest">
+        <methods>
+          <include name="Logout"/>
+          <include name="Launchbrowser"/>
+          <include name="teardown"/>
+          <include name="CheckLoadTime_SubcontractorQuotation"/>
+          <include name="Login"/>
+        </methods>
+      </class> <!-- com.bhicmspkg.Tests.WebpageloadTimeTest -->
+    </classes>
+  </test> <!-- RegressionTest_LoadTime(failed) -->
+</suite> <!-- Failed suite [BHI_AGAG_CMS] -->

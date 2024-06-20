@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [SC-Integration UI]">
+  <listeners>
+    <listener class-name="com.bhicmspkg.Utility.Reporting"/>
+  </listeners>
+  <test thread-count="5" name="RegressionTest_UI(failed)">
+    <classes>
+      <class name="com.bhicmspkg.Tests.UIMenuTest">
+        <methods>
+          <include name="Login"/>
+          <include name="Launchbrowser"/>
+          <include name="teardown"/>
+          <include name="Checkinstyleelement_taxslab"/>
+          <include name="Checkinstyleelement_SubcontractorpaymentReport"/>
+          <include name="Checkinstyleelement_WarehouseReceiptPage"/>
+          <include name="Checkinstyleelement_WarehouseListPage"/>
+          <include name="Checkinstyleelement_projecttemplate"/>
+          <include name="Logout"/>
+        </methods>
+      </class> <!-- com.bhicmspkg.Tests.UIMenuTest -->
+    </classes>
+  </test> <!-- RegressionTest_UI(failed) -->
+</suite> <!-- Failed suite [SC-Integration UI] -->

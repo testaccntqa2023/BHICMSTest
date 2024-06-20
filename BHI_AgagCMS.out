@@ -1,0 +1,16 @@
+2023-12-08 10:31:28 INFO  TestBase:62 - -----------Browser is launching---------
+2023-12-08 10:31:28 INFO  TestBase:63 - -----------URL is getting---------
+2023-12-08 10:31:31 INFO  WaitHelper:26 - 40
+2023-12-08 10:31:31 INFO  WaitHelper:31 - 2400
+2023-12-08 10:31:31 INFO  TestBase:72 - -----------Application is loaded----------------
+2023-12-08 10:31:31 INFO  LoginPage:32 - ----------Username is getting------------
+2023-12-08 10:31:33 INFO  LoginPage:37 - ----------Password is getting------------
+2023-12-08 10:31:33 INFO  LoginPage:42 - ----------Loginbutton is clicked------------
+2023-12-08 10:31:33 INFO  UIMenuTest:55 - --------Login is doing------------
+2023-12-08 10:31:37 INFO  GenericHelper:56 - element is displayed..[[ChromeDriver: chrome on windows (a1fd6be482e5a986cf12de9ff00a6755)] -> xpath: //li//a[text()='Home']]
+2023-12-08 10:31:37 INFO  UIMenuTest:61 - ==============login is sucessful=========================
+2023-12-08 10:31:37 INFO  SalesPage:86 - ---click sales menu--------------
+2023-12-08 10:31:38 INFO  SalesPage:464 - ----click on sales option from sales menu---
+2023-12-08 10:39:39 INFO  UIMenuTest:148 - ---Count of style attribute in a sales web page------259
+2023-12-08 10:39:41 INFO  LogoutPage:40 - user icon is clicked!!!!
+2023-12-08 10:39:42 INFO  LogoutPage:47 - user click logout!!!!

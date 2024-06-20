@@ -1,0 +1,881 @@
+<html>
+<head>
+<title>TestNG:  RegressionTest_UI</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>RegressionTest_UI</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>91/4/0</td>
+</tr><tr>
+<td>Started on:</td><td>Mon Jun 03 10:22:13 IST 2024</td>
+</tr>
+<tr><td>Total time:</td><td>1600 seconds (1600761 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_WarehouseListPage()'><b>Checkinstyleelement_WarehouseListPage</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td><div><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//*[@id=&apos;yw11&apos;]/li[3]/ul/li[1]//a[text()=&apos;Warehouse &apos;]&quot;}
+  (Session info: chrome=125.0.6422.113)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.11.0&apos;, revision: &apos;040bc5406b&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;15.0.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [08ab6b590e7550ef7689844a4788c66a, findElement {using=xpath, value=//*[@id=&apos;yw11&apos;]/li[3]/ul/li[1]//a[text()=&apos;Warehouse &apos;]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 125.0.6422.113, chrome: {chromedriverVersion: 125.0.6422.141 (4b1e8393712..., userDataDir: C:\Users\divya\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59284}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59284/devtoo..., se:cdpVersion: 125.0.6422.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 08ab6b590e7550ef7689844a4788c66a
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:200)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:133)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:52)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:191)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:196)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:171)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:355)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:349)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at com.sun.proxy.$Proxy18.click(Unknown Source)
+	at com.bhicmspkg.Pages.WarehousePage.Clickwarehouseoption(WarehousePage.java:87)
+	at com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_WarehouseListPage(UIMenuTest.java:260)
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace86796480", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace86796480'><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//*[@id=&apos;yw11&apos;]/li[3]/ul/li[1]//a[text()=&apos;Warehouse &apos;]&quot;}
+  (Session info: chrome=125.0.6422.113)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.11.0&apos;, revision: &apos;040bc5406b&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;15.0.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [08ab6b590e7550ef7689844a4788c66a, findElement {using=xpath, value=//*[@id=&apos;yw11&apos;]/li[3]/ul/li[1]//a[text()=&apos;Warehouse &apos;]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 125.0.6422.113, chrome: {chromedriverVersion: 125.0.6422.141 (4b1e8393712..., userDataDir: C:\Users\divya\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59284}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59284/devtoo..., se:cdpVersion: 125.0.6422.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 08ab6b590e7550ef7689844a4788c66a
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:64)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:500)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:481)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:200)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:133)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:52)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:191)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:196)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:171)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:355)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:349)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at com.sun.proxy.$Proxy18.click(Unknown Source)
+	at com.bhicmspkg.Pages.WarehousePage.Clickwarehouseoption(WarehousePage.java:87)
+	at com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_WarehouseListPage(UIMenuTest.java:260)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:64)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:564)
+	at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:124)
+	at org.testng.internal.Invoker.invokeMethod(Invoker.java:583)
+	at org.testng.internal.Invoker.invokeTestMethod(Invoker.java:719)
+	at org.testng.internal.Invoker.invokeTestMethods(Invoker.java:989)
+	at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:125)
+	at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:109)
+	at org.testng.TestRunner.privateRun(TestRunner.java:648)
+	at org.testng.TestRunner.run(TestRunner.java:505)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:455)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:450)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:415)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:364)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:84)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1208)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1137)
+	at org.testng.TestNG.runSuites(TestNG.java:1049)
+	at org.testng.TestNG.run(TestNG.java:1017)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:251)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77)
+</pre></div></td>
+<td>30</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_WarehouseReceiptPage()'><b>Checkinstyleelement_WarehouseReceiptPage</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td><div><pre>org.openqa.selenium.ElementNotInteractableException: element not interactable
+  (Session info: chrome=125.0.6422.113)
+Build info: version: &apos;4.11.0&apos;, revision: &apos;040bc5406b&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;15.0.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [08ab6b590e7550ef7689844a4788c66a, clickElement {id=f.190F336F4614D4439EE538C41BD5898D.d.4F63A4C8B20516D58C9AFBBE505BADE4.e.8375}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 125.0.6422.113, chrome: {chromedriverVersion: 125.0.6422.141 (4b1e8393712..., userDataDir: C:\Users\divya\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59284}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59284/devtoo..., se:cdpVersion: 125.0.6422.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (08ab6b590e7550ef7689844a4788c66a)] -&gt; xpath: //li//a[text()=&apos;Warehouse Receipt &apos;]]
+Session ID: 08ab6b590e7550ef7689844a4788c66a
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:200)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:133)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:52)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:191)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:196)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:171)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:224)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:77)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at com.sun.proxy.$Proxy18.click(Unknown Source)
+	at com.bhicmspkg.Pages.WarehousePage.clickwhreceipt(WarehousePage.java:163)
+	at com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_WarehouseReceiptPage(UIMenuTest.java:289)
+... Removed 34 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace39670300", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace39670300'><pre>org.openqa.selenium.ElementNotInteractableException: element not interactable
+  (Session info: chrome=125.0.6422.113)
+Build info: version: &apos;4.11.0&apos;, revision: &apos;040bc5406b&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;15.0.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [08ab6b590e7550ef7689844a4788c66a, clickElement {id=f.190F336F4614D4439EE538C41BD5898D.d.4F63A4C8B20516D58C9AFBBE505BADE4.e.8375}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 125.0.6422.113, chrome: {chromedriverVersion: 125.0.6422.141 (4b1e8393712..., userDataDir: C:\Users\divya\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59284}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59284/devtoo..., se:cdpVersion: 125.0.6422.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (08ab6b590e7550ef7689844a4788c66a)] -&gt; xpath: //li//a[text()=&apos;Warehouse Receipt &apos;]]
+Session ID: 08ab6b590e7550ef7689844a4788c66a
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:64)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:500)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:481)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:200)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:133)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:52)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:191)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:196)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:171)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:224)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:77)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:64)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:564)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at com.sun.proxy.$Proxy18.click(Unknown Source)
+	at com.bhicmspkg.Pages.WarehousePage.clickwhreceipt(WarehousePage.java:163)
+	at com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_WarehouseReceiptPage(UIMenuTest.java:289)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:64)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:564)
+	at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:124)
+	at org.testng.internal.Invoker.invokeMethod(Invoker.java:583)
+	at org.testng.internal.Invoker.invokeTestMethod(Invoker.java:719)
+	at org.testng.internal.Invoker.invokeTestMethods(Invoker.java:989)
+	at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:125)
+	at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:109)
+	at org.testng.TestRunner.privateRun(TestRunner.java:648)
+	at org.testng.TestRunner.run(TestRunner.java:505)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:455)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:450)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:415)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:364)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:84)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1208)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1137)
+	at org.testng.TestNG.runSuites(TestNG.java:1049)
+	at org.testng.TestNG.run(TestNG.java:1017)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:251)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77)
+</pre></div></td>
+<td>30</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_projecttemplate()'><b>Checkinstyleelement_projecttemplate</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td><div><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//li//a[contains(text(),&apos;Project Template&apos;)]&quot;}
+  (Session info: chrome=125.0.6422.113)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.11.0&apos;, revision: &apos;040bc5406b&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;15.0.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [08ab6b590e7550ef7689844a4788c66a, findElement {using=xpath, value=//li//a[contains(text(),&apos;Project Template&apos;)]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 125.0.6422.113, chrome: {chromedriverVersion: 125.0.6422.141 (4b1e8393712..., userDataDir: C:\Users\divya\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59284}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59284/devtoo..., se:cdpVersion: 125.0.6422.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 08ab6b590e7550ef7689844a4788c66a
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:200)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:133)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:52)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:191)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:196)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:171)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:355)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:349)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at com.sun.proxy.$Proxy18.click(Unknown Source)
+	at com.bhicmspkg.Pages.Masterpage.clickprojecttemplate(Masterpage.java:247)
+	at com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_projecttemplate(UIMenuTest.java:1377)
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace296710787", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace296710787'><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//li//a[contains(text(),&apos;Project Template&apos;)]&quot;}
+  (Session info: chrome=125.0.6422.113)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.11.0&apos;, revision: &apos;040bc5406b&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;15.0.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [08ab6b590e7550ef7689844a4788c66a, findElement {using=xpath, value=//li//a[contains(text(),&apos;Project Template&apos;)]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 125.0.6422.113, chrome: {chromedriverVersion: 125.0.6422.141 (4b1e8393712..., userDataDir: C:\Users\divya\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59284}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59284/devtoo..., se:cdpVersion: 125.0.6422.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 08ab6b590e7550ef7689844a4788c66a
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:64)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:500)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:481)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:200)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:133)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:52)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:191)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:196)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:171)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:355)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:349)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at com.sun.proxy.$Proxy18.click(Unknown Source)
+	at com.bhicmspkg.Pages.Masterpage.clickprojecttemplate(Masterpage.java:247)
+	at com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_projecttemplate(UIMenuTest.java:1377)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:64)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:564)
+	at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:124)
+	at org.testng.internal.Invoker.invokeMethod(Invoker.java:583)
+	at org.testng.internal.Invoker.invokeTestMethod(Invoker.java:719)
+	at org.testng.internal.Invoker.invokeTestMethods(Invoker.java:989)
+	at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:125)
+	at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:109)
+	at org.testng.TestRunner.privateRun(TestRunner.java:648)
+	at org.testng.TestRunner.run(TestRunner.java:505)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:455)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:450)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:415)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:364)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:84)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1208)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1137)
+	at org.testng.TestNG.runSuites(TestNG.java:1049)
+	at org.testng.TestNG.run(TestNG.java:1017)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:251)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77)
+</pre></div></td>
+<td>30</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_taxslab()'><b>Checkinstyleelement_taxslab</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td><div><pre>org.openqa.selenium.ElementNotInteractableException: element not interactable
+  (Session info: chrome=125.0.6422.113)
+Build info: version: &apos;4.11.0&apos;, revision: &apos;040bc5406b&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;15.0.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [08ab6b590e7550ef7689844a4788c66a, clickElement {id=f.190F336F4614D4439EE538C41BD5898D.d.6CABBAD874C3374C7A8671937BE3577F.e.71737}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 125.0.6422.113, chrome: {chromedriverVersion: 125.0.6422.141 (4b1e8393712..., userDataDir: C:\Users\divya\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59284}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59284/devtoo..., se:cdpVersion: 125.0.6422.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (08ab6b590e7550ef7689844a4788c66a)] -&gt; xpath: //li//a[contains(text(),&apos;Tax Slab&apos;)]]
+Session ID: 08ab6b590e7550ef7689844a4788c66a
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:200)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:133)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:52)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:191)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:196)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:171)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:224)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:77)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at com.sun.proxy.$Proxy18.click(Unknown Source)
+	at com.bhicmspkg.Pages.Masterpage.clicktaxslab(Masterpage.java:251)
+	at com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_taxslab(UIMenuTest.java:1401)
+... Removed 33 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1132337350", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1132337350'><pre>org.openqa.selenium.ElementNotInteractableException: element not interactable
+  (Session info: chrome=125.0.6422.113)
+Build info: version: &apos;4.11.0&apos;, revision: &apos;040bc5406b&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;15.0.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [08ab6b590e7550ef7689844a4788c66a, clickElement {id=f.190F336F4614D4439EE538C41BD5898D.d.6CABBAD874C3374C7A8671937BE3577F.e.71737}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 125.0.6422.113, chrome: {chromedriverVersion: 125.0.6422.141 (4b1e8393712..., userDataDir: C:\Users\divya\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59284}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59284/devtoo..., se:cdpVersion: 125.0.6422.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (08ab6b590e7550ef7689844a4788c66a)] -&gt; xpath: //li//a[contains(text(),&apos;Tax Slab&apos;)]]
+Session ID: 08ab6b590e7550ef7689844a4788c66a
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:64)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:500)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:481)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:200)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:133)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:52)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:191)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:196)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:171)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:224)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:77)
+	at jdk.internal.reflect.GeneratedMethodAccessor6.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:564)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at com.sun.proxy.$Proxy18.click(Unknown Source)
+	at com.bhicmspkg.Pages.Masterpage.clicktaxslab(Masterpage.java:251)
+	at com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_taxslab(UIMenuTest.java:1401)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:64)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:564)
+	at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:124)
+	at org.testng.internal.Invoker.invokeMethod(Invoker.java:583)
+	at org.testng.internal.Invoker.invokeTestMethod(Invoker.java:719)
+	at org.testng.internal.Invoker.invokeTestMethods(Invoker.java:989)
+	at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:125)
+	at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:109)
+	at org.testng.TestRunner.privateRun(TestRunner.java:648)
+	at org.testng.TestRunner.run(TestRunner.java:505)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:455)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:450)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:415)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:364)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:84)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1208)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1137)
+	at org.testng.TestNG.runSuites(TestNG.java:1049)
+	at org.testng.TestNG.run(TestNG.java:1017)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:251)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77)
+</pre></div></td>
+<td>30</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstleelement_HomePage()'><b>Checkinstleelement_HomePage</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>47</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_Agingreport()'><b>Checkinstyleelement_Agingreport</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>9</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_BulkvendorpaymentReport()'><b>Checkinstyleelement_BulkvendorpaymentReport</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>10</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_Cashbalancereport()'><b>Checkinstyleelement_Cashbalancereport</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>19</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_ClientsPage()'><b>Checkinstyleelement_ClientsPage</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>5</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_ClientsType()'><b>Checkinstyleelement_ClientsType</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>4</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_Company()'><b>Checkinstyleelement_Company</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>7</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_CompletedProjectPage()'><b>Checkinstyleelement_CompletedProjectPage</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>6</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_ConsumptionRequestPage()'><b>Checkinstyleelement_ConsumptionRequestPage</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>10</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_DailyexpensePage()'><b>Checkinstyleelement_DailyexpensePage</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>12</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_Dailyexpensereport()'><b>Checkinstyleelement_Dailyexpensereport</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>8</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_Dailyexpreport()'><b>Checkinstyleelement_Dailyexpreport</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>47</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_Dailyfinancialreport()'><b>Checkinstyleelement_Dailyfinancialreport</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>7</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_Dailyfinancialsummaryreport()'><b>Checkinstyleelement_Dailyfinancialsummaryreport</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>7</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_DaybookPage()'><b>Checkinstyleelement_DaybookPage</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>12</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_DefectReturnPage()'><b>Checkinstyleelement_DefectReturnPage</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>8</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_FinancialReport()'><b>Checkinstyleelement_FinancialReport</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>8</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_ItemestimationPage()'><b>Checkinstyleelement_ItemestimationPage</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>8</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_LabourReportPage()'><b>Checkinstyleelement_LabourReportPage</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>11</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_MaterialConsumptionReport()'><b>Checkinstyleelement_MaterialConsumptionReport</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>7</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_PLReport()'><b>Checkinstyleelement_PLReport</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>6</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_PendingbillsReport()'><b>Checkinstyleelement_PendingbillsReport</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>20</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_PettycashPaymentPage()'><b>Checkinstyleelement_PettycashPaymentPage</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>19</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_PreviouspurchasePage()'><b>Checkinstyleelement_PreviouspurchasePage</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>8</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_ProjectPage()'><b>Checkinstyleelement_ProjectPage</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>10</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_PurchaseBillPage()'><b>Checkinstyleelement_PurchaseBillPage</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>18</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_PurchaseOrderPage()'><b>Checkinstyleelement_PurchaseOrderPage</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>19</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_Purchasereturn()'><b>Checkinstyleelement_Purchasereturn</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>10</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_QuantityestimationReport()'><b>Checkinstyleelement_QuantityestimationReport</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>8</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_ReceiptReport()'><b>Checkinstyleelement_ReceiptReport</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>7</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_ReconciliationReport()'><b>Checkinstyleelement_ReconciliationReport</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>8</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_SalaryReport()'><b>Checkinstyleelement_SalaryReport</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>7</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_SalesQuotationGeneratorPage()'><b>Checkinstyleelement_SalesQuotationGeneratorPage</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>81</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_SalesQuotationPage()'><b>Checkinstyleelement_SalesQuotationPage</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>11</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_Sales_salesPage()'><b>Checkinstyleelement_Sales_salesPage</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>12</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_SalesquotationReport()'><b>Checkinstyleelement_SalesquotationReport</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>41</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_StockStatusReport()'><b>Checkinstyleelement_StockStatusReport</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>27</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_StockcorrectionReport()'><b>Checkinstyleelement_StockcorrectionReport</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>12</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_StockopeningBalancePage()'><b>Checkinstyleelement_StockopeningBalancePage</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>28</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_StockvalueReport()'><b>Checkinstyleelement_StockvalueReport</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>28</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_SubcontractorBill()'><b>Checkinstyleelement_SubcontractorBill</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>8</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_SubcontractorList()'><b>Checkinstyleelement_SubcontractorList</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>8</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_SubcontractorPayment()'><b>Checkinstyleelement_SubcontractorPayment</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>48</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_SubcontractorQuotation()'><b>Checkinstyleelement_SubcontractorQuotation</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>43</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_Subcontractorpayment()'><b>Checkinstyleelement_Subcontractorpayment</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>40</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_SubcontractorpaymentReport()'><b>Checkinstyleelement_SubcontractorpaymentReport</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>9</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_TDSReport()'><b>Checkinstyleelement_TDSReport</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>10</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_TaxReport()'><b>Checkinstyleelement_TaxReport</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>6</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_TransferReport()'><b>Checkinstyleelement_TransferReport</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>9</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_VendorPaymentPage()'><b>Checkinstyleelement_VendorPaymentPage</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>9</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_VendorPaymentReport()'><b>Checkinstyleelement_VendorPaymentReport</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>8</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_VendorsListPage()'><b>Checkinstyleelement_VendorsListPage</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>8</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_WarehouseDespatchPage()'><b>Checkinstyleelement_WarehouseDespatchPage</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>11</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_WarehousestockcorrectionPage()'><b>Checkinstyleelement_WarehousestockcorrectionPage</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>11</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_Weeklypaymentreport()'><b>Checkinstyleelement_Weeklypaymentreport</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>16</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_Workstatusreport()'><b>Checkinstyleelement_Workstatusreport</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>5</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_applicationerrorlog()'><b>Checkinstyleelement_applicationerrorlog</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>159</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_bank()'><b>Checkinstyleelement_bank</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>5</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_bankreconciliation()'><b>Checkinstyleelement_bankreconciliation</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>14</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_cashbalance()'><b>Checkinstyleelement_cashbalance</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>8</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_clickdaybook()'><b>Checkinstyleelement_clickdaybook</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>87</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_clickdaybooktransaction()'><b>Checkinstyleelement_clickdaybooktransaction</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>8</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_companyeditlog()'><b>Checkinstyleelement_companyeditlog</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>4</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_dailyexpensetype()'><b>Checkinstyleelement_dailyexpensetype</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>6</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_deleterequests()'><b>Checkinstyleelement_deleterequests</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>4</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_deposit()'><b>Checkinstyleelement_deposit</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>4</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_duplicateentries()'><b>Checkinstyleelement_duplicateentries</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>14</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_expensehead()'><b>Checkinstyleelement_expensehead</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>7</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_exportdata()'><b>Checkinstyleelement_exportdata</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>5</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_generalsettings()'><b>Checkinstyleelement_generalsettings</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>4</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_location()'><b>Checkinstyleelement_location</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>5</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_menupermissions()'><b>Checkinstyleelement_menupermissions</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>18</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_mstrpurchaseitem()'><b>Checkinstyleelement_mstrpurchaseitem</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>43</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_newprojectrptReport()'><b>Checkinstyleelement_newprojectrptReport</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>7</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_pettycashReport()'><b>Checkinstyleelement_pettycashReport</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>8</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_projectReport()'><b>Checkinstyleelement_projectReport</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>7</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_projectpaymentReport()'><b>Checkinstyleelement_projectpaymentReport</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>7</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_purchaseReport()'><b>Checkinstyleelement_purchaseReport</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>7</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_purchasebillReport()'><b>Checkinstyleelement_purchasebillReport</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>22</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_quotationcategory()'><b>Checkinstyleelement_quotationcategory</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>5</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_quotationfinish()'><b>Checkinstyleelement_quotationfinish</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>5</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_quotationfootertemplate()'><b>Checkinstyleelement_quotationfootertemplate</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>5</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_quotationitem()'><b>Checkinstyleelement_quotationitem</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>7</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_quotationitemrate()'><b>Checkinstyleelement_quotationitemrate</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>7</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_quotationworktype()'><b>Checkinstyleelement_quotationworktype</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>5</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_salesexecutive()'><b>Checkinstyleelement_salesexecutive</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>5</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_unit()'><b>Checkinstyleelement_unit</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>5</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_updateeditlog()'><b>Checkinstyleelement_updateeditlog</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>8</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_userroles()'><b>Checkinstyleelement_userroles</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>5</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_usersType()'><b>Checkinstyleelement_usersType</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>9</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+<tr>
+<td title='com.bhicmspkg.Tests.UIMenuTest.Checkinstyleelement_worktype()'><b>Checkinstyleelement_worktype</b><br>Test class: com.bhicmspkg.Tests.UIMenuTest</td>
+<td></td>
+<td>5</td>
+<td>com.bhicmspkg.Tests.UIMenuTest@26abb146</td></tr>
+</table><p>
+</body>
+</html>
