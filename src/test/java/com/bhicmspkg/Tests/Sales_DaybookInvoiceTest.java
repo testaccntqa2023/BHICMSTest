@@ -23,7 +23,7 @@ import com.bhicmspkg.Pages.SubcontractorPage;
 import com.bhicmspkg.Pages.VendorPage;
 import com.bhicmspkg.TestBase.TestBase;
 
-import sun.util.logging.resources.logging;
+
 
 public class Sales_DaybookInvoiceTest extends TestBase{
 	Masterpage mstr;
