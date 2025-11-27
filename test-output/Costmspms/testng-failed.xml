@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Costmspms]">
+  <listeners>
+    <listener class-name="com.bhicmspkg.Utility.Reporting"/>
+  </listeners>
+  <test thread-count="5" name="RegressionTest(failed)">
+    <classes>
+      <class name="com.bhicmspkg.Tests.MaterialREquisitionPOTest">
+        <methods>
+          <include name="Logout"/>
+          <include name="Launchbrowser"/>
+          <include name="teardown"/>
+          <include name="Login"/>
+          <include name="CreateBillWithoutPO"/>
+        </methods>
+      </class> <!-- com.bhicmspkg.Tests.MaterialREquisitionPOTest -->
+      <class name="com.bhicmspkg.Tests.MaterialREquisitionWithoutPOTest">
+        <methods>
+          <include name="Login"/>
+          <include name="Logout"/>
+          <include name="CreateBillitemsWithoutPO"/>
+          <include name="Launchbrowser"/>
+          <include name="teardown"/>
+        </methods>
+      </class> <!-- com.bhicmspkg.Tests.MaterialREquisitionWithoutPOTest -->
+    </classes>
+  </test> <!-- RegressionTest(failed) -->
+</suite> <!-- Failed suite [Costmspms] -->

@@ -3,15 +3,14 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="com.bhicmspkg.Tests.BankTest">
+      <class name="VerifyfileDownloadTest">
         <methods>
+          <include name="ReportDownloadtest"/>
           <include name="Launchbrowser"/>
-          <include name="Login"/>
           <include name="teardown"/>
-          <include name="Logout"/>
-          <include name="CreateBank"/>
+          <include name="Login"/>
         </methods>
-      </class> <!-- com.bhicmspkg.Tests.BankTest -->
+      </class> <!-- VerifyfileDownloadTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

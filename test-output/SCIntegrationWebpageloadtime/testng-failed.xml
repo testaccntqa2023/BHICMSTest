@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [SCIntegrationWebpageloadtime]">
+  <listeners>
+    <listener class-name="com.bhicmspkg.Utility.Reporting"/>
+  </listeners>
+  <test thread-count="5" name=" RegressionTest_LoadTime(failed)">
+    <classes>
+      <class name="com.bhicmspkg.Tests.WebpageloadTimeTest">
+        <methods>
+          <include name="CheckLoadTime_Itemestimation"/>
+          <include name="CheckLoadTime_PurchaseOrder"/>
+          <include name="Login"/>
+          <include name="Launchbrowser"/>
+          <include name="teardown"/>
+          <include name="CheckLoadTime_HomePage"/>
+          <include name="Logout"/>
+          <include name="CheckLoadTime_PurchaseBill"/>
+          <include name="CheckLoadTime_WarehouseReceipt"/>
+          <include name="CheckLoadTime_QuotationGeneration_Edit"/>
+        </methods>
+      </class> <!-- com.bhicmspkg.Tests.WebpageloadTimeTest -->
+    </classes>
+  </test> <!--  RegressionTest_LoadTime(failed) -->
+</suite> <!-- Failed suite [SCIntegrationWebpageloadtime] -->

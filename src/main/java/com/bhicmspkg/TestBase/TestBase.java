@@ -6,40 +6,35 @@ import java.io.IOException;
 import java.text.SimpleDateFormat;
 import java.time.Duration;
 import java.util.Calendar;
-import java.util.HashMap;
-import java.util.Map;
-import java.util.NoSuchElementException;
+
 import java.util.Properties;
-import java.util.UUID;
+
 import java.util.concurrent.TimeUnit;
 import org.apache.commons.io.FileUtils;
 import org.apache.log4j.Logger;
 import org.apache.log4j.PropertyConfigurator;
-import org.openqa.selenium.By;
+
 import org.openqa.selenium.OutputType;
 import org.openqa.selenium.TakesScreenshot;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.chrome.ChromeDriver;
-import org.openqa.selenium.chrome.ChromeOptions;
+
 import org.openqa.selenium.edge.EdgeDriver;
-import org.openqa.selenium.remote.DesiredCapabilities;
+
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
 import org.testng.annotations.AfterClass;
 import org.testng.annotations.BeforeClass;
-import org.testng.annotations.BeforeSuite;
+
 
 import com.aventstack.extentreports.ExtentReports;
 import com.aventstack.extentreports.ExtentTest;
-import com.aventstack.extentreports.reporter.ExtentHtmlReporter;
+
+import com.aventstack.extentreports.reporter.ExtentSparkReporter;
 import com.bhicmspkg.Config.Config;
 import com.bhicmspkg.Helper.LoggerHelper;
 import com.bhicmspkg.Helper.WaitHelper;
-
-import io.github.bonigarcia.wdm.WebDriverManager;
-
-
 
 public class TestBase {
 	private final Logger log = LoggerHelper.getLogger(TestBase.class);
@@ -47,7 +42,7 @@ public class TestBase {
 	FileInputStream fin;
 	protected Properties pr;
 	protected static WebDriver driver;
-	ExtentHtmlReporter htmlreport;
+	ExtentSparkReporter htmlreport;
 	ExtentReports extreport;
 	ExtentTest test;
 	WaitHelper waitHelper ;
@@ -76,6 +71,21 @@ public class TestBase {
 		// co.getImplicitwait();
 		 log.info("-----------Application is loaded----------------");
 	}
+public String getScreenShotbase64() throws IOException{
+		
+		/*if(imageName.equals("")){
+		imageName = "blank";
+		}*/
+		String base64code = ((TakesScreenshot)driver).getScreenshotAs(OutputType.BASE64);
+		String imagelocation = System.getProperty("user.dir")+"/Screenshots/";
+		Calendar calendar = Calendar.getInstance();
+		SimpleDateFormat formater = new SimpleDateFormat("dd_MM_yyyy_hh_mm_ss");
+		String actualImageName = imagelocation+base64code+"_"+formater.format(calendar.getTime())+".png";
+		File destFile = new File(actualImageName);
+		
+		//FileUtils.copyFile(base64code, destFile);
+		return actualImageName;
+	}
 public String getScreenShot(String imageName) throws IOException{
 		
 		if(imageName.equals("")){
@@ -93,12 +103,13 @@ public String getScreenShot(String imageName) throws IOException{
 	}
 	
 	public void captureScreen(WebDriver driver, String tname) throws IOException {
-		//getScreenShot(tname);
+		getScreenShot(tname);
+		/*
 		TakesScreenshot ts = (TakesScreenshot) driver;
 		File source = ts.getScreenshotAs(OutputType.FILE);
 		File target = new File(System.getProperty("user.dir")+"/Screenshots/" + tname + ".png");
 		FileUtils.copyFile(source, target);
-		System.out.println("Screenshot taken");
+		System.out.println("Screenshot taken");*/
 	}
 	/*@BeforeTest
 	public void setupreport()

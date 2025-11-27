@@ -44,5 +44,23 @@ public class Windowhelper {
 	  driver.switchTo().window(firstWindowHandle);
   
   }
+  public void switchToFirstWindow() {
+	    Set<String> windowHandles = driver.getWindowHandles();
+
+	    if (!windowHandles.isEmpty()) {
+	        Iterator<String> iterator = windowHandles.iterator();
+	        String firstWindowHandle = iterator.next();
+	        String secondWindowHandle = iterator.next();
+	        driver.switchTo().window(secondWindowHandle);
+	    } else {
+	        System.out.println("No browser windows are open.");
+	    }
+	}
+
+  public void Switchtocurrentactivewindow()
+  {
+	  String windowHandles = driver.getWindowHandle();
+	  driver.switchTo().window(windowHandles);
+  }
 }
 

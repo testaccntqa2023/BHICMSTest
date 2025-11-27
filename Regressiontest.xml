@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite parallel="false" name="Costmspms">
+  <listeners>
+		<listener class-name="com.bhicmspkg.Utility.Reporting" />
+</listeners>
+<test name="RegressionTest"  > <!--  Major functionalities section-->
+    <classes>
+     <!--class name="com.bhicmspkg.Tests.EquipmentEntriesTest"/>
+      <class name="com.bhicmspkg.Tests.ConsumptionRequestTest"/
+      <class name="com.bhicmspkg.Tests.EquipmentSpecification"/>-->
+      <class name="com.bhicmspkg.Tests.MaterialREquisitionPOTest"/>
+      
+      <class name="com.bhicmspkg.Tests.MaterialREquisitionWithoutPOTest"/>
+      
+    
+    </classes>
+    
+ </test>
+ </suite>

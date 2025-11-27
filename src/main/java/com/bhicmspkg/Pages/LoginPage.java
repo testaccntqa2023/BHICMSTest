@@ -19,7 +19,7 @@ public class LoginPage {
 	private final Logger logger=LoggerHelper.getLogger(LoginPage.class);
 	@FindBy(id="LoginForm_username")public WebElement username;
 	@FindBy(id="LoginForm_password")public WebElement password;
-	@FindBy(xpath="//*[@id='login-form']//div[4]//input[@value='Login']")public WebElement Loginbttn;
+	@FindBy(xpath="//*[@type='submit']")public WebElement Loginbttn;
 	@FindBy(xpath="//li//a[text()='Home']")public WebElement successmsg;
 	public LoginPage(WebDriver driver)
 	{

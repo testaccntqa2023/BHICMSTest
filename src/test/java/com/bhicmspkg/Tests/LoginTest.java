@@ -3,6 +3,7 @@ package com.bhicmspkg.Tests;
 import java.io.IOException;
 import org.apache.log4j.Logger;
 import org.testng.Assert;
+import org.testng.ITestResult;
 import org.testng.annotations.AfterMethod;
 import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.Test;
@@ -74,7 +75,7 @@ public class LoginTest extends TestBase{
 	  Assert.assertTrue(driver.getTitle().equals(expectedtitle), "Expected and actual title is different.");
   }
   @AfterMethod
-  public void Logout() throws InterruptedException
+  public void Logout(ITestResult result) throws InterruptedException
   {
 	  LogoutPage logout=new LogoutPage(driver);
 	  logout.clickusericon();

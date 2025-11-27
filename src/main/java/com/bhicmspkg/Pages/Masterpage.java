@@ -39,6 +39,10 @@ public class Masterpage {
 	@FindBy(xpath = "//li//a[text()='Quotation Finish']") public WebElement settingsquotfinish;
 	@FindBy(xpath = "//li//a[text()='Quotation Worktype']") public WebElement settingsquotworktype;
 	@FindBy(xpath = "//li//a[text()='Sales Executive']") public WebElement settingssalesexecutive;
+	@FindBy(xpath = "//li//a[text()='Equipments']") public WebElement equipments;
+	@FindBy(xpath = "//li//a[text()='Equipment Specification']") public WebElement equipmentspec;
+	
+	
 	//category============================================================================================
 	@FindBy(xpath="//*[@id='QuotationCategoryMaster_name']")public WebElement categoryname;
 	@FindBy(xpath="//*[@id='quotation-category-master-form']/div/div[2]/input[1]")public WebElement createcategorybtn;
@@ -621,4 +625,14 @@ public void clickstockopeningbalance()
 		logger.info("-----------click bank reconcialiation-------");
 	}
 	
+	
+//Equipments
+	public void clickequipments()
+	{
+		this.equipments.click();
+	}
+	public void clickequipmentspec()
+	{
+		this.equipmentspec.click();
+	}
 }

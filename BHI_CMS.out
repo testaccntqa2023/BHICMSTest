@@ -1,0 +1,461 @@
+2025-11-20 14:23:59 INFO  TestBase:62 - -----------Browser is launching---------
+2025-11-20 14:23:59 INFO  TestBase:63 - -----------URL is getting---------
+2025-11-20 14:24:10 INFO  WaitHelper:26 - 40
+2025-11-20 14:24:10 INFO  WaitHelper:31 - 2400
+2025-11-20 14:24:10 INFO  TestBase:72 - -----------Application is loaded----------------
+2025-11-20 14:24:10 INFO  MaterialREquisitionWithoutPOTest:152 - file is getting!!!!!
+2025-11-20 14:24:10 INFO  MaterialREquisitionWithoutPOTest:163 - Excel data is returned
+2025-11-20 14:24:10 INFO  LoginPage:32 - ----------Username is getting------------
+2025-11-20 14:24:12 INFO  LoginPage:37 - ----------Password is getting------------
+2025-11-20 14:24:24 INFO  LoginPage:42 - ----------Loginbutton is clicked------------
+2025-11-20 14:24:24 INFO  MaterialREquisitionWithoutPOTest:35 - --------Login is doing------------
+2025-11-20 14:24:24 INFO  GenericHelper:59 - element is displayed..[[ChromeDriver: chrome on windows (e60f2bd78c4df02e46825ef21583a37c)] -> xpath: //li//a[text()='Home']]
+2025-11-20 14:24:24 INFO  MaterialREquisitionWithoutPOTest:41 - ==============login is sucessful=========================
+2025-11-20 14:24:25 INFO  PurchasePage:107 - ----------click purchase menu--------------------
+2025-11-20 14:24:28 INFO  PurchasePage:112 - ----------click material requisition option--------------------
+2025-11-20 14:24:32 INFO  PurchasePage:117 - ----------click Addmaterialrequisition--------------------
+2025-11-20 14:24:34 INFO  WaitHelper:65 - element found...Choose Company
+agac interiors
+Ozark Mountain Construction
+Amster
+Test company 123
+BHICompany
+Infotech
+Horizoninfotech
+QABHI Company
+ANCA_BLR
+Planet
+Rahul
+Mastercompany
+EnrichInnovation
+Test Company Test
+ARISE
+Intel
+Innovation
+IntelPvtLtd
+EBONY
+IDEAL INTERIORS
+2025-11-20 14:24:34 INFO  DropdownHelper:42 - Locator : [[ChromeDriver: chrome on windows (e60f2bd78c4df02e46825ef21583a37c)] -> name: MaterialRequisition[company_id]] Value : Amster
+2025-11-20 14:24:36 INFO  WaitHelper:65 - element found...Select Project
+AI Mobile
+BHIProject
+Horizone
+TESTER Project
+QABHI project
+Expo
+new testing project
+HCL
+test
+Sabastian House
+test new site
+Abijith 20 march
+Ebony Project
+TestNewPro
+Philips
+2025-11-20 14:24:36 INFO  DropdownHelper:42 - Locator : [[ChromeDriver: chrome on windows (e60f2bd78c4df02e46825ef21583a37c)] -> id: project_id] Value : AI Mobile
+2025-11-20 14:24:38 INFO  LogoutPage:40 - user icon is clicked!!!!
+2025-11-20 14:24:40 INFO  LogoutPage:47 - user click logout!!!!
+2025-11-20 14:24:40 INFO  MaterialREquisitionWithoutPOTest:172 - file is getting!!!!!
+2025-11-20 14:24:40 INFO  MaterialREquisitionWithoutPOTest:183 - Excel data is returned
+2025-11-20 14:24:40 INFO  LoginPage:32 - ----------Username is getting------------
+2025-11-20 14:24:42 INFO  LoginPage:37 - ----------Password is getting------------
+2025-11-20 14:24:42 INFO  LoginPage:42 - ----------Loginbutton is clicked------------
+2025-11-20 14:24:42 INFO  MaterialREquisitionWithoutPOTest:35 - --------Login is doing------------
+2025-11-20 14:24:49 INFO  GenericHelper:59 - element is displayed..[[ChromeDriver: chrome on windows (e60f2bd78c4df02e46825ef21583a37c)] -> xpath: //li//a[text()='Home']]
+2025-11-20 14:24:49 INFO  MaterialREquisitionWithoutPOTest:41 - ==============login is sucessful=========================
+2025-11-20 14:24:49 INFO  PurchasePage:107 - ----------click purchase menu--------------------
+2025-11-20 14:24:53 INFO  PurchasePage:112 - ----------click material requisition option--------------------
+2025-11-20 14:24:53 INFO  WaitHelper:65 - element found...ABC
+Abijith 20 march
+Agacinterior
+AI Mobile
+ANCABLRProject
+ARISEPjt
+ASH
+BHI Project
+BHI Test Project
+BHIProject
+BPL Project
+BSNL
+ConsumptionProject
+Dolfine
+Earth
+Ebony Project
+EnRIch
+Expo
+HCL
+Horizone
+Horizoninfotechpjt
+Infotech
+Innovation
+IntelPjt
+INtelProject
+Lourde
+Masterproject
+Masterproject1
+new testing project
+Philips
+PMS project
+Project1
+QABHI project
+RAHUL PC
+Rivendell
+Sabastian House
+Space Center
+ST.JHONS ORTHADOX-PAAMBADY
+test
+Test Company 123
+Test interior project
+test new site
+Test Project test
+TESTER Project
+TestNewPro
+tetsingnew
+Windows
+2025-11-20 14:24:53 INFO  DropdownHelper:42 - Locator : [[ChromeDriver: chrome on windows (e60f2bd78c4df02e46825ef21583a37c)] -> name: MaterialRequisition[project_id]] Value : AI Mobile
+2025-11-20 14:24:53 INFO  WaitHelper:65 - element found...PMS
+ACCOUNTS
+2025-11-20 14:24:53 INFO  DropdownHelper:42 - Locator : [[ChromeDriver: chrome on windows (e60f2bd78c4df02e46825ef21583a37c)] -> name: MaterialRequisition[type_from]] Value : ACCOUNTS
+2025-11-20 14:24:56 INFO  PurchasePage:165 - ----------click edit of the  material requisition option--------------------
+2025-11-20 14:24:56 INFO  WaitHelper:65 - element found...Select Materials
+Test
+Cement
+Paint
+Msand
+Pipes
+Brick
+Plastic
+Steel
+Testrtdrd
+Electrical
+Cricket
+Wirebasket
+Timbers
+Timbermaterial
+Varnish
+Hinges
+Edgeband Mm
+M1
+Plywood
+Tandom Box
+Screw And Fittings
+Profiles
+Gurjan
+Laminate
+Edgeband1
+Quadro Sliders
+Optimizing
+Pastingcharges
+Labour
+Marble
+Cementtype3
+Cementplaster
+Other
+2025-11-20 14:24:56 INFO  DropdownHelper:42 - Locator : [[ChromeDriver: chrome on windows (e60f2bd78c4df02e46825ef21583a37c)] -> id: requisition_item] Value : Cement
+2025-11-20 14:24:58 INFO  WaitHelper:65 - element found...Select Unit
+nos
+SQFT
+Numbers
+2025-11-20 14:24:58 INFO  DropdownHelper:42 - Locator : [[ChromeDriver: chrome on windows (e60f2bd78c4df02e46825ef21583a37c)] -> xpath: //*[@id='requisition_unit']] Value : nos
+2025-11-20 14:25:05 INFO  LogoutPage:40 - user icon is clicked!!!!
+2025-11-20 14:25:06 INFO  LogoutPage:47 - user click logout!!!!
+2025-11-20 14:25:06 INFO  LoginPage:32 - ----------Username is getting------------
+2025-11-20 14:25:08 INFO  LoginPage:37 - ----------Password is getting------------
+2025-11-20 14:25:14 INFO  LoginPage:42 - ----------Loginbutton is clicked------------
+2025-11-20 14:25:14 INFO  MaterialREquisitionWithoutPOTest:35 - --------Login is doing------------
+2025-11-20 14:25:15 INFO  GenericHelper:59 - element is displayed..[[ChromeDriver: chrome on windows (e60f2bd78c4df02e46825ef21583a37c)] -> xpath: //li//a[text()='Home']]
+2025-11-20 14:25:15 INFO  MaterialREquisitionWithoutPOTest:41 - ==============login is sucessful=========================
+2025-11-20 14:25:15 INFO  PurchasePage:107 - ----------click purchase menu--------------------
+2025-11-20 14:25:18 INFO  PurchasePage:112 - ----------click material requisition option--------------------
+2025-11-20 14:25:18 INFO  WaitHelper:65 - element found...ABC
+Abijith 20 march
+Agacinterior
+AI Mobile
+ANCABLRProject
+ARISEPjt
+ASH
+BHI Project
+BHI Test Project
+BHIProject
+BPL Project
+BSNL
+ConsumptionProject
+Dolfine
+Earth
+Ebony Project
+EnRIch
+Expo
+HCL
+Horizone
+Horizoninfotechpjt
+Infotech
+Innovation
+IntelPjt
+INtelProject
+Lourde
+Masterproject
+Masterproject1
+new testing project
+Philips
+PMS project
+Project1
+QABHI project
+RAHUL PC
+Rivendell
+Sabastian House
+Space Center
+ST.JHONS ORTHADOX-PAAMBADY
+test
+Test Company 123
+Test interior project
+test new site
+Test Project test
+TESTER Project
+TestNewPro
+tetsingnew
+Windows
+2025-11-20 14:25:18 INFO  DropdownHelper:42 - Locator : [[ChromeDriver: chrome on windows (e60f2bd78c4df02e46825ef21583a37c)] -> name: MaterialRequisition[project_id]] Value : AI Mobile
+2025-11-20 14:25:18 INFO  WaitHelper:65 - element found...PMS
+ACCOUNTS
+2025-11-20 14:25:19 INFO  DropdownHelper:42 - Locator : [[ChromeDriver: chrome on windows (e60f2bd78c4df02e46825ef21583a37c)] -> name: MaterialRequisition[type_from]] Value : ACCOUNTS
+2025-11-20 14:25:21 INFO  PurchasePage:165 - ----------click edit of the  material requisition option--------------------
+2025-11-20 14:25:21 INFO  WaitHelper:65 - element found...Select Materials
+Test
+Cement
+Paint
+Msand
+Pipes
+Brick
+Plastic
+Steel
+Testrtdrd
+Electrical
+Cricket
+Wirebasket
+Timbers
+Timbermaterial
+Varnish
+Hinges
+Edgeband Mm
+M1
+Plywood
+Tandom Box
+Screw And Fittings
+Profiles
+Gurjan
+Laminate
+Edgeband1
+Quadro Sliders
+Optimizing
+Pastingcharges
+Labour
+Marble
+Cementtype3
+Cementplaster
+Other
+2025-11-20 14:25:21 INFO  DropdownHelper:42 - Locator : [[ChromeDriver: chrome on windows (e60f2bd78c4df02e46825ef21583a37c)] -> id: requisition_item] Value : Paint
+2025-11-20 14:25:24 INFO  WaitHelper:65 - element found...Select Unit
+nos
+SQFT
+2025-11-20 14:25:24 INFO  DropdownHelper:42 - Locator : [[ChromeDriver: chrome on windows (e60f2bd78c4df02e46825ef21583a37c)] -> xpath: //*[@id='requisition_unit']] Value : nos
+2025-11-20 14:25:30 INFO  LogoutPage:40 - user icon is clicked!!!!
+2025-11-20 14:25:31 INFO  LogoutPage:47 - user click logout!!!!
+2025-11-20 14:25:31 INFO  LoginPage:32 - ----------Username is getting------------
+2025-11-20 14:25:33 INFO  LoginPage:37 - ----------Password is getting------------
+2025-11-20 14:25:33 INFO  LoginPage:42 - ----------Loginbutton is clicked------------
+2025-11-20 14:25:33 INFO  MaterialREquisitionWithoutPOTest:35 - --------Login is doing------------
+2025-11-20 14:25:39 INFO  GenericHelper:59 - element is displayed..[[ChromeDriver: chrome on windows (e60f2bd78c4df02e46825ef21583a37c)] -> xpath: //li//a[text()='Home']]
+2025-11-20 14:25:39 INFO  MaterialREquisitionWithoutPOTest:41 - ==============login is sucessful=========================
+2025-11-20 14:25:40 INFO  PurchasePage:107 - ----------click purchase menu--------------------
+2025-11-20 14:25:43 INFO  PurchasePage:112 - ----------click material requisition option--------------------
+2025-11-20 14:25:43 INFO  WaitHelper:65 - element found...ABC
+Abijith 20 march
+Agacinterior
+AI Mobile
+ANCABLRProject
+ARISEPjt
+ASH
+BHI Project
+BHI Test Project
+BHIProject
+BPL Project
+BSNL
+ConsumptionProject
+Dolfine
+Earth
+Ebony Project
+EnRIch
+Expo
+HCL
+Horizone
+Horizoninfotechpjt
+Infotech
+Innovation
+IntelPjt
+INtelProject
+Lourde
+Masterproject
+Masterproject1
+new testing project
+Philips
+PMS project
+Project1
+QABHI project
+RAHUL PC
+Rivendell
+Sabastian House
+Space Center
+ST.JHONS ORTHADOX-PAAMBADY
+test
+Test Company 123
+Test interior project
+test new site
+Test Project test
+TESTER Project
+TestNewPro
+tetsingnew
+Windows
+2025-11-20 14:25:43 INFO  DropdownHelper:42 - Locator : [[ChromeDriver: chrome on windows (e60f2bd78c4df02e46825ef21583a37c)] -> name: MaterialRequisition[project_id]] Value : AI Mobile
+2025-11-20 14:25:43 INFO  WaitHelper:65 - element found...PMS
+ACCOUNTS
+2025-11-20 14:25:43 INFO  DropdownHelper:42 - Locator : [[ChromeDriver: chrome on windows (e60f2bd78c4df02e46825ef21583a37c)] -> name: MaterialRequisition[type_from]] Value : ACCOUNTS
+2025-11-20 14:25:46 INFO  PurchasePage:170 - ----------click ADD PO of the  material requisition option--------------------
+2025-11-20 14:25:46 INFO  PurchasePage:176 - ----------click ADD PO of the  material requisition option--------------------
+2025-11-20 14:25:55 INFO  WaitHelper:65 - element found...         Choose Company
+                   Amster
+         
+        
+2025-11-20 14:25:55 INFO  DropdownHelper:42 - Locator : [[ChromeDriver: chrome on windows (e60f2bd78c4df02e46825ef21583a37c)] -> xpath: //*[@id='company_id']] Value : Amster
+2025-11-20 14:25:55 INFO  WaitHelper:65 - element found...                 AI Mobile
+                 
+2025-11-20 14:25:55 INFO  DropdownHelper:42 - Locator : [[ChromeDriver: chrome on windows (e60f2bd78c4df02e46825ef21583a37c)] -> xpath: //*[@id='project']] Value : AI Mobile
+2025-11-20 14:25:55 INFO  WaitHelper:65 - element found...                Choose Expense Head
+                 
+2025-11-20 14:25:56 INFO  DropdownHelper:42 - Locator : [[ChromeDriver: chrome on windows (e60f2bd78c4df02e46825ef21583a37c)] -> xpath: //*[@id='expense_head']] Value : ceiling
+2025-11-20 14:25:56 INFO  WaitHelper:65 - element found...Select Vendor
+2025-11-20 14:25:56 INFO  DropdownHelper:42 - Locator : [[ChromeDriver: chrome on windows (e60f2bd78c4df02e46825ef21583a37c)] -> xpath: //*[@id='vendor']] Value : sam
+2025-11-20 14:25:56 INFO  WaitHelper:65 - element found...-Choose a Warehouse-
+testing
+Horizone
+WH_DEC_24
+warehouse-Philips
+warehouse-TestNewPro
+warehouse-ABC
+warehouse-ST.JHONS ORTHADOX-PAAMBADY
+warehouse-Ebony Project
+Cargowarehouse
+warehouse-INtelProject
+test
+warehouse-Abijith 20 march
+warehouse-Dolfine
+warehouse-Innovation
+warehouse-test new site
+warehouse-Sabastian House
+warehouse-test
+warehouse-HCL
+warehouse-new testing project
+WH1
+warehouse-IntelPjt
+warehouse-ARISEPjt
+warehouse-Test Project test
+warehouse-EnRIch
+warehouse-Expo
+warehouse-Horizoninfotechpjt
+warehouse-QABHIProduction
+warehouse-Masterproject1
+warehouse-Masterproject
+warehouse-Test interior project
+Test warehouse
+warehouse-RAHUL PC i
+warehouse-Test Company 123
+warehouse-ASH
+warehouse-tetsingnew
+warehouse-Rivendell
+warehouse-Earth
+warehouse-ANCABLRProject
+warehouse-QABHI project
+warehouse-testproject1
+warehouse-EcoBuilds Project
+warehouse-TESTER Project
+warehouse-Yes4S
+warehouse-Project1
+warehouse-Jacob Steels
+warehouse-Horizone1
+warehouse-Infotech
+warehouse-Agacinterior
+Bhiwarehouse
+warehouse-BHIProject
+Tester
+Lourde
+warehouse-Lourde
+warehouse-PMS project
+warehouse-BSNL
+warehouse-new pp
+Space Center Warehouse
+QA Test Warehouse
+warehouse-AI Mobile
+2025-11-20 14:25:56 INFO  DropdownHelper:42 - Locator : [[ChromeDriver: chrome on windows (e60f2bd78c4df02e46825ef21583a37c)] -> xpath: //*[@id='Warehousestock_warehousestock_warehouseid']] Value : warehouse-AI Mobile
+2025-11-20 14:25:59 INFO  LogoutPage:40 - user icon is clicked!!!!
+2025-11-20 14:26:03 INFO  LogoutPage:47 - user click logout!!!!
+2025-11-20 14:26:03 INFO  LoginPage:32 - ----------Username is getting------------
+2025-11-20 14:26:05 INFO  LoginPage:37 - ----------Password is getting------------
+2025-11-20 14:26:10 INFO  LoginPage:42 - ----------Loginbutton is clicked------------
+2025-11-20 14:26:10 INFO  MaterialREquisitionWithoutPOTest:35 - --------Login is doing------------
+2025-11-20 14:26:11 INFO  GenericHelper:59 - element is displayed..[[ChromeDriver: chrome on windows (e60f2bd78c4df02e46825ef21583a37c)] -> xpath: //li//a[text()='Home']]
+2025-11-20 14:26:11 INFO  MaterialREquisitionWithoutPOTest:41 - ==============login is sucessful=========================
+2025-11-20 14:26:11 INFO  PurchasePage:107 - ----------click purchase menu--------------------
+2025-11-20 14:26:15 INFO  PurchasePage:112 - ----------click material requisition option--------------------
+2025-11-20 14:26:15 INFO  WaitHelper:65 - element found...ABC
+Abijith 20 march
+Agacinterior
+AI Mobile
+ANCABLRProject
+ARISEPjt
+ASH
+BHI Project
+BHI Test Project
+BHIProject
+BPL Project
+BSNL
+ConsumptionProject
+Dolfine
+Earth
+Ebony Project
+EnRIch
+Expo
+HCL
+Horizone
+Horizoninfotechpjt
+Infotech
+Innovation
+IntelPjt
+INtelProject
+Lourde
+Masterproject
+Masterproject1
+new testing project
+Philips
+PMS project
+Project1
+QABHI project
+RAHUL PC
+Rivendell
+Sabastian House
+Space Center
+ST.JHONS ORTHADOX-PAAMBADY
+test
+Test Company 123
+Test interior project
+test new site
+Test Project test
+TESTER Project
+TestNewPro
+tetsingnew
+Windows
+2025-11-20 14:26:15 INFO  DropdownHelper:42 - Locator : [[ChromeDriver: chrome on windows (e60f2bd78c4df02e46825ef21583a37c)] -> name: MaterialRequisition[project_id]] Value : AI Mobile
+2025-11-20 14:26:15 INFO  WaitHelper:65 - element found...PMS
+ACCOUNTS
+2025-11-20 14:26:15 INFO  DropdownHelper:42 - Locator : [[ChromeDriver: chrome on windows (e60f2bd78c4df02e46825ef21583a37c)] -> name: MaterialRequisition[type_from]] Value : ACCOUNTS
+2025-11-20 14:26:18 INFO  PurchasePage:170 - ----------click ADD PO of the  material requisition option--------------------
+2025-11-20 14:27:21 INFO  LogoutPage:40 - user icon is clicked!!!!
+2025-11-20 14:27:23 INFO  LogoutPage:47 - user click logout!!!!

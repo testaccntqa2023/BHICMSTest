@@ -39,17 +39,18 @@
     </repository>
   </repositories>
  <dependencies>
+<!-- https://mvnrepository.com/artifact/org.seleniumhq.selenium/selenium-java -->
 <dependency>
     <groupId>org.seleniumhq.selenium</groupId>
     <artifactId>selenium-java</artifactId>
-    <version>4.11.0</version>
+    <version>4.21.0</version>
 </dependency>
 
-<!-- https://mvnrepository.com/artifact/io.github.bonigarcia/webdrivermanager -->
+<!-- https://mvnrepository.com/artifact/org.apache.commons/commons-lang3 -->
 <dependency>
-    <groupId>io.github.bonigarcia</groupId>
-    <artifactId>webdrivermanager</artifactId>
-    <version>5.0.3</version>
+    <groupId>org.apache.commons</groupId>
+    <artifactId>commons-lang3</artifactId>
+    <version>3.4</version>
 </dependency>
 
 <!--https://mvnrepository.com/artifact/com.google.guava/guava -->
@@ -58,6 +59,7 @@
     <artifactId>guava</artifactId>
     <version>31.0.1-jre</version>
 </dependency>
+
 
 <!-- https://mvnrepository.com/artifact/junit/junit -->
 <dependency>
@@ -71,10 +73,15 @@
 <dependency>
     <groupId>org.testng</groupId>
     <artifactId>testng</artifactId>
-    <version>7.4.0</version>
-    <!--  scope>test</scope -->
+    <version>7.1.0</version>
+    <!--  scope>test</scope 6.14.3-->
 </dependency>
-
+<!-- https://mvnrepository.com/artifact/io.github.bonigarcia/webdrivermanager -->
+<dependency>
+    <groupId>io.github.bonigarcia</groupId>
+    <artifactId>webdrivermanager</artifactId>
+    <version>5.0.3</version>
+</dependency>
 
 <!-- https://mvnrepository.com/artifact/log4j/log4j -->
 <dependency>
@@ -82,35 +89,22 @@
     <artifactId>log4j</artifactId>
     <version>1.2.17</version>
 </dependency>
-<!-- https://mvnrepository.com/artifact/com.relevantcodes/extentreports -->
-<!--<dependency>
+<!-- https://mvnrepository.com/artifact/com.relevantcodes/extentreports 
+<dependency>
     <groupId>com.relevantcodes</groupId>
     <artifactId>extentreports</artifactId>
     <version>2.41.2</version>
 </dependency>-->
-<!-- https://mvnrepository.com/artifact/com.aventstack/extentreports -->
-<dependency>
-    <groupId>com.aventstack</groupId>
-    <artifactId>extentreports</artifactId>
-    <version>5.0.9</version>
-</dependency>
-
 <!-- https://mvnrepository.com/artifact/org.apache.poi/poi-ooxml-schemas -->
 <dependency>
     <groupId>org.apache.poi</groupId>
     <artifactId>poi-ooxml-schemas</artifactId>
     <version>3.17</version>
 </dependency>
-  <dependency>
- <groupId>com.aventstack</groupId>
+ <dependency>
+    <groupId>com.aventstack</groupId>
     <artifactId>extentreports</artifactId>
-    <version>3.1.2</version>
-   </dependency>
-<!-- https://mvnrepository.com/artifact/org.apache.commons/commons-lang3 -->
-<dependency>
-    <groupId>org.apache.commons</groupId>
-    <artifactId>commons-lang3</artifactId>
-    <version>3.4</version>
+    <version>5.0.9</version>
 </dependency>
 <!-- https://mvnrepository.com/artifact/org.apache.poi/poi-ooxml -->
 <dependency>
@@ -118,12 +112,12 @@
     <artifactId>poi-ooxml</artifactId>
     <version>3.17</version>
 </dependency>
-	<!-- https://mvnrepository.com/artifact/org.apache.poi/poi -->
-	<dependency>
-	 	<groupId>org.apache.poi</groupId>
-		<artifactId>poi</artifactId>
-		<version>3.17</version>
-	</dependency>
+<!-- https://mvnrepository.com/artifact/org.apache.poi/poi -->
+<dependency>
+ 	<groupId>org.apache.poi</groupId>
+	<artifactId>poi</artifactId>
+	<version>3.17</version>
+</dependency>
 
 <!-- https://mvnrepository.com/artifact/commons-io/commons-io -->
 <dependency>
@@ -137,7 +131,6 @@
       <artifactId>sikulixapi</artifactId>
       <version>1.1.4-SNAPSHOT</version>
    </dependency>
-   
    
 <dependency>
         <groupId>joda-time</groupId>
@@ -157,17 +150,17 @@
     <artifactId>mysql-connector-java</artifactId>
     <version>8.0.21</version>
 </dependency>
-<!-- https://mvnrepository.com/artifact/org.apache.pdfbox/pdfbox -->
+<!-- https://mvnrepository.com/artifact/org.zaproxy/zap-clientapi -->
 <dependency>
-    <groupId>org.apache.pdfbox</groupId>
-    <artifactId>pdfbox</artifactId>
-    <version>2.0.24</version>
+    <groupId>org.zaproxy</groupId>
+    <artifactId>zap-clientapi</artifactId>
+    <version>1.10.0</version>
 </dependency>
-<!-- https://mvnrepository.com/artifact/de.redsix/pdfcompare -->
+<!-- https://mvnrepository.com/artifact/ru.yandex.qatools.ashot/ashot -->
 <dependency>
-    <groupId>de.redsix</groupId>
-    <artifactId>pdfcompare</artifactId>
-    <version>1.1.40</version>
+    <groupId>ru.yandex.qatools.ashot</groupId>
+    <artifactId>ashot</artifactId>
+    <version>1.5.4</version>
 </dependency>
 
  </dependencies>

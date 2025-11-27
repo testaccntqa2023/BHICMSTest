@@ -4,17 +4,18 @@
   <listeners>
     <listener class-name="com.bhicmspkg.Utility.Reporting"/>
   </listeners>
-  <test thread-count="5" name="RegressionTest_LoadTime(failed)">
+  <test thread-count="5" name="ConsumptionTest(failed)">
     <classes>
-      <class name="com.bhicmspkg.Tests.WebpageloadTimeTest">
+      <class name="com.bhicmspkg.Tests.ConsumptionRequestTest">
         <methods>
-          <include name="Logout"/>
+          <include name="ApproveConsumption"/>
+          <include name="Login"/>
           <include name="Launchbrowser"/>
           <include name="teardown"/>
-          <include name="CheckLoadTime_SubcontractorQuotation"/>
-          <include name="Login"/>
+          <include name="Createconsumption"/>
+          <include name="Logout"/>
         </methods>
-      </class> <!-- com.bhicmspkg.Tests.WebpageloadTimeTest -->
+      </class> <!-- com.bhicmspkg.Tests.ConsumptionRequestTest -->
     </classes>
-  </test> <!-- RegressionTest_LoadTime(failed) -->
+  </test> <!-- ConsumptionTest(failed) -->
 </suite> <!-- Failed suite [BHI_AGAG_CMS] -->

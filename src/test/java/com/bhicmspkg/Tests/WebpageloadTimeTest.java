@@ -6,6 +6,7 @@ import java.text.DecimalFormat;
 
 import org.apache.log4j.Logger;
 import org.testng.Assert;
+import org.testng.ITestResult;
 import org.testng.annotations.AfterMethod;
 import org.testng.annotations.BeforeClass;
 import org.testng.annotations.BeforeMethod;
@@ -32,7 +33,7 @@ import com.bhicmspkg.Pages.SubcontractorPage;
 import com.bhicmspkg.Pages.VendorPage;
 import com.bhicmspkg.Pages.WarehousePage;
 import com.bhicmspkg.TestBase.TestBase;
-import com.bhicmspkg.TestBase.TestBase1;
+
 
 public class WebpageloadTimeTest  extends TestBase{
 	 Masterpage mstr;
@@ -458,7 +459,7 @@ public void CheckLoadTime_SubcontractorQuotation() throws InterruptedException
 }
 
 @AfterMethod
-public void Logout() throws InterruptedException
+public void Logout(ITestResult result) throws InterruptedException
 {
 	 
 	   logout=new LogoutPage(driver);

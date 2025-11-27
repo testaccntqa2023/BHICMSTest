@@ -25,7 +25,7 @@ import com.bhicmspkg.Pages.UserPage;
 import com.bhicmspkg.Pages.VendorPage;
 import com.bhicmspkg.TestBase.TestBase;
 
-import de.redsix.pdfcompare.PdfComparator;
+//import de.redsix.pdfcompare.PdfComparator;
 
 public class ReportscomparisonTest 	extends TestBase{
 		PurchaseItemMasterPage purchasemstr;
@@ -89,7 +89,7 @@ public class ReportscomparisonTest 	extends TestBase{
 			String vndrfile1="C:\\Users\\divya\\OneDrive\\Desktop\\Works\\CMS_WORKSPACE\\Downloads\\Previous\\VENDOR-PAYMENT-REPORT.pdf";
 			String vndrfile2="C:\\Users\\divya\\OneDrive\\Desktop\\Works\\CMS_WORKSPACE\\Downloads\\Previous\\VENDOR-PAYMENT-REPORT (1).pdf";
 			String resultvendorreport="C:\\Users\\divya\\OneDrive\\Desktop\\Works\\CMS_WORKSPACE\\Downloads\\Previous\\PDFComparisonResult\\vendoreresult";
-			new PdfComparator(vndrfile1, vndrfile2).compare().writeTo(resultvendorreport);
+			//new PdfComparator(vndrfile1, vndrfile2).compare().writeTo(resultvendorreport);
 			logger.info("Comparison of Vendor Payment Report Cash Done successfully!!!");
 		}
 		

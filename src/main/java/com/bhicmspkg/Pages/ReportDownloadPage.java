@@ -130,6 +130,31 @@ public class ReportDownloadPage {
 	@FindBy(xpath = "//li//a[text()='Subcontractor Payment']")public WebElement subcntrpaymntbyuser;
 	@FindBy(xpath = "//li//a[text()='TDS Report']")public WebElement TDSrpt;
 	@FindBy(xpath = "//li//a[text()='Transfer Report']")public WebElement transferrpt;
+	
+	@FindBy(xpath="//li//a[contains(text(),'Actual Vs Estimation Report')]")public WebElement estimationreport;
+	
+	@FindBy(xpath="//*[@id='project_id']")public WebElement selpjtestimationrept;
+	@FindBy(xpath="//*[@id='btSubmit']")public WebElement estimarptgobutton;
+	@FindBy(xpath="//*[@title='SAVE AS PDF']")public WebElement saveaspdfestimationrpt;
+	
+	public void clicksaveaspdfestimationrpt()
+	{
+		this.saveaspdfestimationrpt.click();
+	}
+	
+	public void clickestrptgobutton()
+	{
+		this.estimarptgobutton.click();
+	}
+	public void selproject(String project)
+	{
+		DropdownHelper dpsel=new DropdownHelper(driver);
+		dpsel.SelectUsingVisibleText(selpjtestimationrept, project);
+	}
+	public void clickestimationreport()
+	{
+		this.estimationreport.click();
+	}
 
 	public void clickagingreport()
 	{

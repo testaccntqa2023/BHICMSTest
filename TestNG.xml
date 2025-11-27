@@ -54,8 +54,12 @@
     <class name="com.bhicmspkg.Tests.UIMenuTest"/>
      </classes>
   </test> 
-  
-  <test name="RegressionTest_DeleteLog"   enabled="false"> <!--  Major UI section-->
+  <test name="ConsumptionTest"   > <!--  Major UI section-->
+    <classes>
+    <class name="com.bhicmspkg.Tests.ConsumptionRequestTest"/>
+     </classes>
+      </test>
+  <test name="RegressionTest_DeleteLog"  enabled="false"> <!--  Major UI section-->
     <classes>
     <class name="com.bhicmspkg.Tests.DeleteLogTest"/>
      </classes>

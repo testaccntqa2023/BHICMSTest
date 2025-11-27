@@ -1,11 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<suite parallel="false" name="SC-Integration UI">
-	<listeners>
+
+<suite parallel="false" name="Costmspms">
+  <listeners>
 		<listener class-name="com.bhicmspkg.Utility.Reporting" />
 </listeners>
-  <test name="RegressionTest_UI"   > <!--  Major UI section-->
+<test name="RegressionTestUI"  > <!--  Major functionalities section-->
     <classes>
-    <class name="com.bhicmspkg.Tests.UIMenuTest"/>
-     </classes>
-  </test> 
-</suite> <!-- Suite -->
+     <class name="com.bhicmspkg.Tests.UIMenuTest"/>
+     
+    
+    </classes>
+    
+ </test>
+ </suite>

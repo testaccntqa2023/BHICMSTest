@@ -16,7 +16,7 @@ import com.bhicmspkg.Helper.LoggerHelper;
 
 
 public class LogoutPage {
-	 WebDriver driver;
+	    WebDriver driver;
 		Properties pr=new Properties();
 		private final Logger logger=LoggerHelper.getLogger(LogoutPage.class);
 		By Logoutimg = By.xpath("//a//img[contains(@src,'/themes/jpvcms/images/avatar.png')]");

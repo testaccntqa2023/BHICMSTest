@@ -1,165 +1,488 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="12" passed="12" failed="0" skipped="0">
+<testng-results ignored="0" total="9" passed="7" failed="2" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2024-06-13T16:45:43 IST" name="Default suite" finished-at="2024-06-13T16:47:50 IST" duration-ms="126968">
+  <suite started-at="2025-11-20T14:21:42 IST" name="Costmspms" finished-at="2025-11-20T14:27:25 IST" duration-ms="342888">
     <groups>
     </groups>
-    <test started-at="2024-06-13T16:45:43 IST" name="Default test" finished-at="2024-06-13T16:47:50 IST" duration-ms="126968">
-      <class name="com.bhicmspkg.Tests.WebpageloadTimeTest">
-        <test-method is-config="true" signature="Launchbrowser()[pri:0, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:45:43 IST" name="Launchbrowser" finished-at="2024-06-13T16:45:49 IST" duration-ms="5509" status="PASS">
+    <test started-at="2025-11-20T14:21:42 IST" name="RegressionTest" finished-at="2025-11-20T14:27:25 IST" duration-ms="342888">
+      <class name="com.bhicmspkg.Tests.MaterialREquisitionPOTest">
+        <test-method is-config="true" signature="Launchbrowser()[pri:0, instance:com.bhicmspkg.Tests.MaterialREquisitionPOTest@aba625]" started-at="2025-11-20T14:21:42 IST" name="Launchbrowser" finished-at="2025-11-20T14:22:10 IST" duration-ms="28429" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Launchbrowser -->
-        <test-method is-config="true" signature="Login()[pri:0, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:45:49 IST" name="Login" finished-at="2024-06-13T16:45:56 IST" duration-ms="6975" status="PASS">
+        <test-method is-config="true" signature="Login()[pri:0, instance:com.bhicmspkg.Tests.MaterialREquisitionPOTest@aba625]" started-at="2025-11-20T14:22:11 IST" name="Login" finished-at="2025-11-20T14:22:21 IST" duration-ms="10022" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Login -->
-        <test-method signature="CheckLoadTime_HomePage()[pri:1, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:45:56 IST" name="CheckLoadTime_HomePage" finished-at="2024-06-13T16:45:58 IST" duration-ms="2239" status="PASS">
+        <test-method signature="CreateMRbase(java.lang.String, java.lang.String, java.lang.String)[pri:1, instance:com.bhicmspkg.Tests.MaterialREquisitionPOTest@aba625]" started-at="2025-11-20T14:22:21 IST" name="CreateMRbase" data-provider="Basicdata" finished-at="2025-11-20T14:22:32 IST" duration-ms="10609" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Amster]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[AI Mobile]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[MRtask1]]>
+              </value>
+            </param>
+          </params>
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- CheckLoadTime_HomePage -->
-        <test-method is-config="true" signature="Logout()[pri:0, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:45:58 IST" name="Logout" finished-at="2024-06-13T16:46:01 IST" duration-ms="3052" status="PASS">
+        </test-method> <!-- CreateMRbase -->
+        <test-method is-config="true" signature="Logout(org.testng.ITestResult)[pri:0, instance:com.bhicmspkg.Tests.MaterialREquisitionPOTest@aba625]" started-at="2025-11-20T14:22:32 IST" name="Logout" finished-at="2025-11-20T14:22:35 IST" duration-ms="3313" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=CreateMRbase status=SUCCESS method=MaterialREquisitionPOTest.CreateMRbase(java.lang.String, java.lang.String, java.lang.String)[pri:1, instance:com.bhicmspkg.Tests.MaterialREquisitionPOTest@aba625] output={null}]]]>
+              </value>
+            </param>
+          </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Logout -->
-        <test-method is-config="true" signature="Login()[pri:0, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:46:01 IST" name="Login" finished-at="2024-06-13T16:46:07 IST" duration-ms="6142" status="PASS">
+        <test-method is-config="true" signature="Login()[pri:0, instance:com.bhicmspkg.Tests.MaterialREquisitionPOTest@aba625]" started-at="2025-11-20T14:22:36 IST" name="Login" finished-at="2025-11-20T14:22:44 IST" duration-ms="8384" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Login -->
-        <test-method signature="CheckLoadTime_PurchaseOrder()[pri:2, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:46:07 IST" name="CheckLoadTime_PurchaseOrder" finished-at="2024-06-13T16:46:09 IST" duration-ms="2280" status="PASS">
+        <test-method signature="CreateMaterialRequisition(java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String)[pri:2, instance:com.bhicmspkg.Tests.MaterialREquisitionPOTest@aba625]" started-at="2025-11-20T14:22:44 IST" name="CreateMaterialRequisition" data-provider="MRCreation" finished-at="2025-11-20T14:22:58 IST" duration-ms="13750" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Cement]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Nos]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[1]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[TODAY()]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[test MR from Accounts]]>
+              </value>
+            </param>
+          </params>
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- CheckLoadTime_PurchaseOrder -->
-        <test-method is-config="true" signature="Logout()[pri:0, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:46:09 IST" name="Logout" finished-at="2024-06-13T16:46:13 IST" duration-ms="3223" status="PASS">
+        </test-method> <!-- CreateMaterialRequisition -->
+        <test-method is-config="true" signature="Logout(org.testng.ITestResult)[pri:0, instance:com.bhicmspkg.Tests.MaterialREquisitionPOTest@aba625]" started-at="2025-11-20T14:22:58 IST" name="Logout" finished-at="2025-11-20T14:23:02 IST" duration-ms="4588" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=CreateMaterialRequisition status=SUCCESS method=MaterialREquisitionPOTest.CreateMaterialRequisition(java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String)[pri:2, instance:com.bhicmspkg.Tests.MaterialREquisitionPOTest@aba625] output={null}]]]>
+              </value>
+            </param>
+          </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Logout -->
-        <test-method is-config="true" signature="Login()[pri:0, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:46:13 IST" name="Login" finished-at="2024-06-13T16:46:18 IST" duration-ms="5121" status="PASS">
+        <test-method is-config="true" signature="Login()[pri:0, instance:com.bhicmspkg.Tests.MaterialREquisitionPOTest@aba625]" started-at="2025-11-20T14:23:02 IST" name="Login" finished-at="2025-11-20T14:23:10 IST" duration-ms="8029" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Login -->
-        <test-method signature="CheckLoadTime_PurchaseBill()[pri:3, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:46:18 IST" name="CheckLoadTime_PurchaseBill" finished-at="2024-06-13T16:46:19 IST" duration-ms="993" status="PASS">
+        <test-method signature="CreateMaterialRequisition(java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String)[pri:2, instance:com.bhicmspkg.Tests.MaterialREquisitionPOTest@aba625]" started-at="2025-11-20T14:23:10 IST" name="CreateMaterialRequisition" data-provider="MRCreation" finished-at="2025-11-20T14:23:24 IST" duration-ms="13730" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Paint]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Nos]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[1]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[TODAY()]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[test MR from Accounts]]>
+              </value>
+            </param>
+          </params>
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- CheckLoadTime_PurchaseBill -->
-        <test-method is-config="true" signature="Logout()[pri:0, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:46:19 IST" name="Logout" finished-at="2024-06-13T16:46:22 IST" duration-ms="3131" status="PASS">
+        </test-method> <!-- CreateMaterialRequisition -->
+        <test-method is-config="true" signature="Logout(org.testng.ITestResult)[pri:0, instance:com.bhicmspkg.Tests.MaterialREquisitionPOTest@aba625]" started-at="2025-11-20T14:23:24 IST" name="Logout" finished-at="2025-11-20T14:23:28 IST" duration-ms="3838" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=CreateMaterialRequisition status=SUCCESS method=MaterialREquisitionPOTest.CreateMaterialRequisition(java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String)[pri:2, instance:com.bhicmspkg.Tests.MaterialREquisitionPOTest@aba625] output={null}]]]>
+              </value>
+            </param>
+          </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Logout -->
-        <test-method is-config="true" signature="Login()[pri:0, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:46:22 IST" name="Login" finished-at="2024-06-13T16:46:27 IST" duration-ms="5537" status="PASS">
+        <test-method is-config="true" signature="Login()[pri:0, instance:com.bhicmspkg.Tests.MaterialREquisitionPOTest@aba625]" started-at="2025-11-20T14:23:28 IST" name="Login" finished-at="2025-11-20T14:23:36 IST" duration-ms="8316" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Login -->
-        <test-method signature="CheckLoadTime_MaterialRequisition()[pri:4, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:46:27 IST" name="CheckLoadTime_MaterialRequisition" finished-at="2024-06-13T16:46:28 IST" duration-ms="721" status="PASS">
+        <test-method signature="CreateBillWithoutPO()[pri:3, instance:com.bhicmspkg.Tests.MaterialREquisitionPOTest@aba625]" started-at="2025-11-20T14:23:36 IST" name="CreateBillWithoutPO" finished-at="2025-11-20T14:23:52 IST" duration-ms="15939" status="FAIL">
+          <exception class="org.openqa.selenium.ElementNotInteractableException">
+            <message>
+              <![CDATA[element not interactable
+  (Session info: chrome=142.0.7444.176)
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '15.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [b17a64676a6a017ffe5dbf16d8018a5e, sendKeysToElement {value=[Ljava.lang.CharSequence;@5f08fe00, id=f.98A8B26218F4C708EB63C0B803438B95.d.05B2B91D7DB1C7634EC9345429B9494D.e.31536}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\divya\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63154}, goog:processID: 34540, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63154/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (b17a64676a6a017ffe5dbf16d8018a5e)] -> id: purchaseno]
+Session ID: b17a64676a6a017ffe5dbf16d8018a5e]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.ElementNotInteractableException: element not interactable
+  (Session info: chrome=142.0.7444.176)
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '15.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [b17a64676a6a017ffe5dbf16d8018a5e, sendKeysToElement {value=[Ljava.lang.CharSequence;@5f08fe00, id=f.98A8B26218F4C708EB63C0B803438B95.d.05B2B91D7DB1C7634EC9345429B9494D.e.31536}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\divya\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63154}, goog:processID: 34540, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63154/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (b17a64676a6a017ffe5dbf16d8018a5e)] -> id: purchaseno]
+Session ID: b17a64676a6a017ffe5dbf16d8018a5e
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:64)
+at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:500)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:481)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+at org.openqa.selenium.remote.RemoteWebElement.sendKeys(RemoteWebElement.java:110)
+at com.bhicmspkg.Tests.MaterialRequisitionPage1.Typemrpuno(MaterialRequisitionPage1.java:263)
+at com.bhicmspkg.Tests.MaterialREquisitionPOTest.CreateBillWithoutPO(MaterialREquisitionPOTest.java:118)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:64)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:564)
+at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:134)
+at org.testng.internal.TestInvoker.invokeMethod(TestInvoker.java:597)
+at org.testng.internal.TestInvoker.invokeTestMethod(TestInvoker.java:173)
+at org.testng.internal.MethodRunner.runInSequence(MethodRunner.java:46)
+at org.testng.internal.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:816)
+at org.testng.internal.TestInvoker.invokeTestMethods(TestInvoker.java:146)
+at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:146)
+at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:766)
+at org.testng.TestRunner.run(TestRunner.java:587)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:384)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:378)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:337)
+at org.testng.SuiteRunner.run(SuiteRunner.java:286)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:53)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:96)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1187)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1109)
+at org.testng.TestNG.runSuites(TestNG.java:1039)
+at org.testng.TestNG.run(TestNG.java:1007)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.ElementNotInteractableException -->
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- CheckLoadTime_MaterialRequisition -->
-        <test-method is-config="true" signature="Logout()[pri:0, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:46:28 IST" name="Logout" finished-at="2024-06-13T16:46:31 IST" duration-ms="2835" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- Logout -->
-        <test-method is-config="true" signature="Login()[pri:0, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:46:31 IST" name="Login" finished-at="2024-06-13T16:46:36 IST" duration-ms="5095" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- Login -->
-        <test-method signature="CheckLoadTime_Itemestimation()[pri:5, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:46:36 IST" name="CheckLoadTime_Itemestimation" finished-at="2024-06-13T16:46:37 IST" duration-ms="765" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- CheckLoadTime_Itemestimation -->
-        <test-method is-config="true" signature="Logout()[pri:0, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:46:37 IST" name="Logout" finished-at="2024-06-13T16:46:40 IST" duration-ms="2862" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- Logout -->
-        <test-method is-config="true" signature="Login()[pri:0, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:46:40 IST" name="Login" finished-at="2024-06-13T16:46:45 IST" duration-ms="5307" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- Login -->
-        <test-method signature="CheckLoadTime_QuotationGenerationList()[pri:6, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:46:45 IST" name="CheckLoadTime_QuotationGenerationList" finished-at="2024-06-13T16:46:47 IST" duration-ms="2090" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- CheckLoadTime_QuotationGenerationList -->
-        <test-method is-config="true" signature="Logout()[pri:0, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:46:47 IST" name="Logout" finished-at="2024-06-13T16:46:50 IST" duration-ms="2799" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- Logout -->
-        <test-method is-config="true" signature="Login()[pri:0, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:46:50 IST" name="Login" finished-at="2024-06-13T16:46:55 IST" duration-ms="4965" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- Login -->
-        <test-method signature="CheckLoadTime_QuotationGeneration_View()[pri:7, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:46:55 IST" name="CheckLoadTime_QuotationGeneration_View" finished-at="2024-06-13T16:46:56 IST" duration-ms="1514" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- CheckLoadTime_QuotationGeneration_View -->
-        <test-method is-config="true" signature="Logout()[pri:0, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:46:56 IST" name="Logout" finished-at="2024-06-13T16:46:59 IST" duration-ms="2786" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- Logout -->
-        <test-method is-config="true" signature="Login()[pri:0, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:46:59 IST" name="Login" finished-at="2024-06-13T16:47:05 IST" duration-ms="6067" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- Login -->
-        <test-method signature="CheckLoadTime_QuotationGeneration_Edit()[pri:8, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:47:05 IST" name="CheckLoadTime_QuotationGeneration_Edit" finished-at="2024-06-13T16:47:07 IST" duration-ms="2039" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- CheckLoadTime_QuotationGeneration_Edit -->
-        <test-method is-config="true" signature="Logout()[pri:0, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:47:07 IST" name="Logout" finished-at="2024-06-13T16:47:10 IST" duration-ms="3152" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- Logout -->
-        <test-method is-config="true" signature="Login()[pri:0, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:47:10 IST" name="Login" finished-at="2024-06-13T16:47:16 IST" duration-ms="5421" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- Login -->
-        <test-method signature="CheckLoadTime_DayBook()[pri:9, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:47:16 IST" name="CheckLoadTime_DayBook" finished-at="2024-06-13T16:47:18 IST" duration-ms="1956" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- CheckLoadTime_DayBook -->
-        <test-method is-config="true" signature="Logout()[pri:0, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:47:18 IST" name="Logout" finished-at="2024-06-13T16:47:21 IST" duration-ms="2794" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- Logout -->
-        <test-method is-config="true" signature="Login()[pri:0, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:47:21 IST" name="Login" finished-at="2024-06-13T16:47:26 IST" duration-ms="5413" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- Login -->
-        <test-method signature="CheckLoadTime_WarehouseReceipt()[pri:10, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:47:26 IST" name="CheckLoadTime_WarehouseReceipt" finished-at="2024-06-13T16:47:27 IST" duration-ms="1033" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- CheckLoadTime_WarehouseReceipt -->
-        <test-method is-config="true" signature="Logout()[pri:0, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:47:27 IST" name="Logout" finished-at="2024-06-13T16:47:30 IST" duration-ms="2820" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- Logout -->
-        <test-method is-config="true" signature="Login()[pri:0, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:47:30 IST" name="Login" finished-at="2024-06-13T16:47:35 IST" duration-ms="4935" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- Login -->
-        <test-method signature="CheckLoadTime_WarehouseDespatch()[pri:11, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:47:35 IST" name="CheckLoadTime_WarehouseDespatch" finished-at="2024-06-13T16:47:36 IST" duration-ms="931" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- CheckLoadTime_WarehouseDespatch -->
-        <test-method is-config="true" signature="Logout()[pri:0, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:47:36 IST" name="Logout" finished-at="2024-06-13T16:47:39 IST" duration-ms="3161" status="PASS">
+        </test-method> <!-- CreateBillWithoutPO -->
+        <test-method is-config="true" signature="Logout(org.testng.ITestResult)[pri:0, instance:com.bhicmspkg.Tests.MaterialREquisitionPOTest@aba625]" started-at="2025-11-20T14:23:52 IST" name="Logout" finished-at="2025-11-20T14:23:55 IST" duration-ms="3223" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=CreateBillWithoutPO status=FAILURE method=MaterialREquisitionPOTest.CreateBillWithoutPO()[pri:3, instance:com.bhicmspkg.Tests.MaterialREquisitionPOTest@aba625] output={null}]]]>
+              </value>
+            </param>
+          </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Logout -->
-        <test-method is-config="true" signature="Login()[pri:0, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:47:39 IST" name="Login" finished-at="2024-06-13T16:47:44 IST" duration-ms="4880" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- Login -->
-        <test-method signature="CheckLoadTime_SubcontractorQuotation()[pri:12, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:47:44 IST" name="CheckLoadTime_SubcontractorQuotation" description="Load Time of subcontractor Quotation" finished-at="2024-06-13T16:47:46 IST" duration-ms="2741" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- CheckLoadTime_SubcontractorQuotation -->
-        <test-method is-config="true" signature="Logout()[pri:0, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:47:46 IST" name="Logout" finished-at="2024-06-13T16:47:49 IST" duration-ms="2880" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- Logout -->
-        <test-method is-config="true" signature="teardown()[pri:0, instance:com.bhicmspkg.Tests.WebpageloadTimeTest@20bd8be5]" started-at="2024-06-13T16:47:49 IST" name="teardown" finished-at="2024-06-13T16:47:50 IST" duration-ms="756" status="PASS">
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.bhicmspkg.Tests.MaterialREquisitionPOTest@aba625]" started-at="2025-11-20T14:23:55 IST" name="teardown" finished-at="2025-11-20T14:23:56 IST" duration-ms="806" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- teardown -->
-      </class> <!-- com.bhicmspkg.Tests.WebpageloadTimeTest -->
-    </test> <!-- Default test -->
-  </suite> <!-- Default suite -->
+      </class> <!-- com.bhicmspkg.Tests.MaterialREquisitionPOTest -->
+      <class name="com.bhicmspkg.Tests.MaterialREquisitionWithoutPOTest">
+        <test-method is-config="true" signature="Launchbrowser()[pri:0, instance:com.bhicmspkg.Tests.MaterialREquisitionWithoutPOTest@97e93f1]" started-at="2025-11-20T14:23:56 IST" name="Launchbrowser" finished-at="2025-11-20T14:24:10 IST" duration-ms="13903" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Launchbrowser -->
+        <test-method is-config="true" signature="Login()[pri:0, instance:com.bhicmspkg.Tests.MaterialREquisitionWithoutPOTest@97e93f1]" started-at="2025-11-20T14:24:10 IST" name="Login" finished-at="2025-11-20T14:24:24 IST" duration-ms="14010" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Login -->
+        <test-method signature="CreateMRbase(java.lang.String, java.lang.String, java.lang.String)[pri:1, instance:com.bhicmspkg.Tests.MaterialREquisitionWithoutPOTest@97e93f1]" started-at="2025-11-20T14:24:24 IST" name="CreateMRbase" data-provider="Basicdata" finished-at="2025-11-20T14:24:36 IST" duration-ms="11767" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Amster]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[AI Mobile]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[MRtask1]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CreateMRbase -->
+        <test-method is-config="true" signature="Logout(org.testng.ITestResult)[pri:0, instance:com.bhicmspkg.Tests.MaterialREquisitionWithoutPOTest@97e93f1]" started-at="2025-11-20T14:24:36 IST" name="Logout" finished-at="2025-11-20T14:24:40 IST" duration-ms="3588" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=CreateMRbase status=SUCCESS method=MaterialREquisitionWithoutPOTest.CreateMRbase(java.lang.String, java.lang.String, java.lang.String)[pri:1, instance:com.bhicmspkg.Tests.MaterialREquisitionWithoutPOTest@97e93f1] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Logout -->
+        <test-method is-config="true" signature="Login()[pri:0, instance:com.bhicmspkg.Tests.MaterialREquisitionWithoutPOTest@97e93f1]" started-at="2025-11-20T14:24:40 IST" name="Login" finished-at="2025-11-20T14:24:49 IST" duration-ms="8961" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Login -->
+        <test-method signature="CreateMaterialRequisition(java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String)[pri:2, instance:com.bhicmspkg.Tests.MaterialREquisitionWithoutPOTest@97e93f1]" started-at="2025-11-20T14:24:49 IST" name="CreateMaterialRequisition" data-provider="MRCreation" finished-at="2025-11-20T14:25:03 IST" duration-ms="14022" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Cement]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Nos]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[1]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[TODAY()]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[test MR from Accounts]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CreateMaterialRequisition -->
+        <test-method is-config="true" signature="Logout(org.testng.ITestResult)[pri:0, instance:com.bhicmspkg.Tests.MaterialREquisitionWithoutPOTest@97e93f1]" started-at="2025-11-20T14:25:03 IST" name="Logout" finished-at="2025-11-20T14:25:06 IST" duration-ms="3558" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=CreateMaterialRequisition status=SUCCESS method=MaterialREquisitionWithoutPOTest.CreateMaterialRequisition(java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String)[pri:2, instance:com.bhicmspkg.Tests.MaterialREquisitionWithoutPOTest@97e93f1] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Logout -->
+        <test-method is-config="true" signature="Login()[pri:0, instance:com.bhicmspkg.Tests.MaterialREquisitionWithoutPOTest@97e93f1]" started-at="2025-11-20T14:25:06 IST" name="Login" finished-at="2025-11-20T14:25:15 IST" duration-ms="8820" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Login -->
+        <test-method signature="CreateMaterialRequisition(java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String)[pri:2, instance:com.bhicmspkg.Tests.MaterialREquisitionWithoutPOTest@97e93f1]" started-at="2025-11-20T14:25:15 IST" name="CreateMaterialRequisition" data-provider="MRCreation" finished-at="2025-11-20T14:25:28 IST" duration-ms="12771" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Paint]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Nos]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[1]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[TODAY()]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[test MR from Accounts]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CreateMaterialRequisition -->
+        <test-method is-config="true" signature="Logout(org.testng.ITestResult)[pri:0, instance:com.bhicmspkg.Tests.MaterialREquisitionWithoutPOTest@97e93f1]" started-at="2025-11-20T14:25:28 IST" name="Logout" finished-at="2025-11-20T14:25:31 IST" duration-ms="3141" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=CreateMaterialRequisition status=SUCCESS method=MaterialREquisitionWithoutPOTest.CreateMaterialRequisition(java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String)[pri:2, instance:com.bhicmspkg.Tests.MaterialREquisitionWithoutPOTest@97e93f1] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Logout -->
+        <test-method is-config="true" signature="Login()[pri:0, instance:com.bhicmspkg.Tests.MaterialREquisitionWithoutPOTest@97e93f1]" started-at="2025-11-20T14:25:31 IST" name="Login" finished-at="2025-11-20T14:25:39 IST" duration-ms="8148" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Login -->
+        <test-method signature="CreateBillWithoutPO()[pri:3, instance:com.bhicmspkg.Tests.MaterialREquisitionWithoutPOTest@97e93f1]" started-at="2025-11-20T14:25:39 IST" name="CreateBillWithoutPO" finished-at="2025-11-20T14:25:57 IST" duration-ms="18119" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CreateBillWithoutPO -->
+        <test-method is-config="true" signature="Logout(org.testng.ITestResult)[pri:0, instance:com.bhicmspkg.Tests.MaterialREquisitionWithoutPOTest@97e93f1]" started-at="2025-11-20T14:25:57 IST" name="Logout" finished-at="2025-11-20T14:26:03 IST" duration-ms="5880" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=CreateBillWithoutPO status=SUCCESS method=MaterialREquisitionWithoutPOTest.CreateBillWithoutPO()[pri:3, instance:com.bhicmspkg.Tests.MaterialREquisitionWithoutPOTest@97e93f1] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Logout -->
+        <test-method is-config="true" signature="Login()[pri:0, instance:com.bhicmspkg.Tests.MaterialREquisitionWithoutPOTest@97e93f1]" started-at="2025-11-20T14:26:03 IST" name="Login" finished-at="2025-11-20T14:26:11 IST" duration-ms="7811" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Login -->
+        <test-method signature="CreateBillitemsWithoutPO()[pri:4, instance:com.bhicmspkg.Tests.MaterialREquisitionWithoutPOTest@97e93f1]" started-at="2025-11-20T14:26:11 IST" name="CreateBillitemsWithoutPO" finished-at="2025-11-20T14:27:19 IST" duration-ms="67789" status="FAIL">
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.xpath: //*[@id='description']' (tried for 30 second(s) with 500 milliseconds interval)]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.xpath: //*[@id='description']' (tried for 30 second(s) with 500 milliseconds interval)
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+at com.bhicmspkg.Helper.WaitHelper.waitForElementvisible(WaitHelper.java:64)
+at com.bhicmspkg.Tests.MaterialRequisitionPage1.selbillitemsmrWPO(MaterialRequisitionPage1.java:281)
+at com.bhicmspkg.Tests.MaterialREquisitionWithoutPOTest.CreateBillitemsWithoutPO(MaterialREquisitionWithoutPOTest.java:141)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:64)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:564)
+at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:134)
+at org.testng.internal.TestInvoker.invokeMethod(TestInvoker.java:597)
+at org.testng.internal.TestInvoker.invokeTestMethod(TestInvoker.java:173)
+at org.testng.internal.MethodRunner.runInSequence(MethodRunner.java:46)
+at org.testng.internal.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:816)
+at org.testng.internal.TestInvoker.invokeTestMethods(TestInvoker.java:146)
+at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:146)
+at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:766)
+at org.testng.TestRunner.run(TestRunner.java:587)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:384)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:378)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:337)
+at org.testng.SuiteRunner.run(SuiteRunner.java:286)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:53)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:96)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1187)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1109)
+at org.testng.TestNG.runSuites(TestNG.java:1039)
+at org.testng.TestNG.run(TestNG.java:1007)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//*[@id='description']"}
+  (Session info: chrome=142.0.7444.176)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '15.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [e60f2bd78c4df02e46825ef21583a37c, findElement {using=xpath, value=//*[@id='description']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\divya\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53578}, goog:processID: 19052, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53578/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: e60f2bd78c4df02e46825ef21583a37c
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:64)
+at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:500)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:481)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:355)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:349)
+at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+at com.sun.proxy.$Proxy18.isDisplayed(Unknown Source)
+at org.openqa.selenium.support.ui.ExpectedConditions.elementIfVisible(ExpectedConditions.java:304)
+at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:290)
+at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:287)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203)
+... 31 more
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CreateBillitemsWithoutPO -->
+        <test-method is-config="true" signature="Logout(org.testng.ITestResult)[pri:0, instance:com.bhicmspkg.Tests.MaterialREquisitionWithoutPOTest@97e93f1]" started-at="2025-11-20T14:27:19 IST" name="Logout" finished-at="2025-11-20T14:27:23 IST" duration-ms="4158" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=CreateBillitemsWithoutPO status=FAILURE method=MaterialREquisitionWithoutPOTest.CreateBillitemsWithoutPO()[pri:4, instance:com.bhicmspkg.Tests.MaterialREquisitionWithoutPOTest@97e93f1] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Logout -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.bhicmspkg.Tests.MaterialREquisitionWithoutPOTest@97e93f1]" started-at="2025-11-20T14:27:23 IST" name="teardown" finished-at="2025-11-20T14:27:25 IST" duration-ms="1734" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- com.bhicmspkg.Tests.MaterialREquisitionWithoutPOTest -->
+    </test> <!-- RegressionTest -->
+  </suite> <!-- Costmspms -->
 </testng-results>

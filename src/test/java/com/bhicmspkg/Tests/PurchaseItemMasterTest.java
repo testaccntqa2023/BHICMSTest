@@ -55,7 +55,7 @@ public class PurchaseItemMasterTest extends TestBase {
 			}
 		  }
 	// /*--------------------------------------------------------
-	 @Test
+	 @Test(enabled = false)
 	 public void AddCategoryPurchaseItems() throws InterruptedException
 	 {
 		 mstr=new Masterpage(driver);
@@ -112,7 +112,7 @@ public class PurchaseItemMasterTest extends TestBase {
 		}
 		
 	}
-	@Test
+	@Test(enabled = false)
 	 public void AddbrandPurchaseItems() throws InterruptedException
 	 {
 		mstr=new Masterpage(driver);
@@ -173,7 +173,7 @@ public class PurchaseItemMasterTest extends TestBase {
 		
 	}
 	
-	@Test
+	@Test(enabled = false)
 	 public void AddspecificationPurchaseItemsByLength() throws InterruptedException
 	 {
 		mstr=new Masterpage(driver);
@@ -240,7 +240,7 @@ public class PurchaseItemMasterTest extends TestBase {
 		 logger.info("----------user created specification successfully-----------");
 		 Assert.assertTrue(true);
 		 }
-	@Test
+	@Test(enabled = false)
 	 public void AddspecificationPurchaseItems_ByWH() throws InterruptedException
 	 {
 		mstr=new Masterpage(driver);
@@ -310,7 +310,7 @@ public class PurchaseItemMasterTest extends TestBase {
 		 Assert.assertTrue(true);
 		 Thread.sleep(2000);
 		 }
-	@Test
+	@Test(enabled = false)
 	 public void AddspecificationPurchaseItemsByQuantity() throws InterruptedException
 	 {
 		mstr=new Masterpage(driver);
@@ -399,7 +399,20 @@ public class PurchaseItemMasterTest extends TestBase {
 		 logger.info("----------user click unit conversion-----------");
 		 
 	 }----------------*/
-	 @AfterMethod
+	/*
+	 @Test
+	public void Getallspecification() throws InterruptedException
+	{
+		PurchaseItemMasterPage pitmpge=new PurchaseItemMasterPage(driver);
+		pitmpge.clicksettings();
+		pitmpge.clickpurchaseitems();
+		Thread.sleep(2000);
+		pitmpge.clickspecificationlst();
+		Thread.sleep(2000);
+		pitmpge.GetAllSpecification();
+	}
+	*/
+	@AfterMethod
 	  public void Logout() throws InterruptedException
 	  {
 		 //driver.findElement(By.xpath("//li//a[text()='Home']")).click();

@@ -71,5 +71,14 @@ public class WaitHelper {
 		return wait.until(ExpectedConditions.elementToBeSelected(element));
 	}
 
+	public void waitForElementtoselect(WebDriver driver2, WebElement selconpjt, Duration ofSeconds) {
+		// TODO Auto-generated method stub
+		
+	}
+public void waitforfiledownload()
+{
+	WebDriverWait wait=new WebDriverWait(driver, Duration.ofSeconds(40));
+	//wait.until(ExpectedConditions.)
+}
 
 }

@@ -1,17 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
-<suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
-  <test thread-count="5" name="Default test(failed)">
+<suite name="Failed suite [Costmspms]">
+  <listeners>
+    <listener class-name="com.bhicmspkg.Utility.Reporting"/>
+  </listeners>
+  <test thread-count="5" name="RegressionTest(failed)">
     <classes>
-      <class name="com.bhicmspkg.Tests.BankTest">
+      <class name="com.bhicmspkg.Tests.MaterialREquisitionPOTest">
         <methods>
-          <include name="Launchbrowser"/>
-          <include name="Login"/>
-          <include name="teardown"/>
           <include name="Logout"/>
-          <include name="CreateBank"/>
+          <include name="Launchbrowser"/>
+          <include name="teardown"/>
+          <include name="Login"/>
+          <include name="CreateBillWithoutPO"/>
         </methods>
-      </class> <!-- com.bhicmspkg.Tests.BankTest -->
+      </class> <!-- com.bhicmspkg.Tests.MaterialREquisitionPOTest -->
+      <class name="com.bhicmspkg.Tests.MaterialREquisitionWithoutPOTest">
+        <methods>
+          <include name="Login"/>
+          <include name="Logout"/>
+          <include name="CreateBillitemsWithoutPO"/>
+          <include name="Launchbrowser"/>
+          <include name="teardown"/>
+        </methods>
+      </class> <!-- com.bhicmspkg.Tests.MaterialREquisitionWithoutPOTest -->
     </classes>
-  </test> <!-- Default test(failed) -->
-</suite> <!-- Failed suite [Default suite] -->
+  </test> <!-- RegressionTest(failed) -->
+</suite> <!-- Failed suite [Costmspms] -->

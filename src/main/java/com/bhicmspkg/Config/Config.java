@@ -59,6 +59,10 @@ public class Config {
 	{
 		return pr.getProperty("purchitmmstrfile");
 	}
+	public String Getfilename()
+	{
+		return pr.getProperty("purchitmmstrfile");
+	}
 	public String Getcompanyname()
 	{
 		return pr.getProperty("Companyname");
@@ -155,5 +159,8 @@ public class Config {
 	{
 		return pr.getProperty("Year");
 	}
-	
+	public String Getmrtaskname()
+	{
+		return pr.getProperty("MRTaskname");
+	}
 }

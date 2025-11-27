@@ -1,6 +1,7 @@
 package com.bhicmspkg.Pages;
 
 import java.io.IOException;
+import java.time.Duration;
 import java.util.List;
 import java.util.Properties;
 import org.apache.commons.lang.RandomStringUtils;
@@ -18,6 +19,7 @@ import com.bhicmspkg.Helper.DropdownHelper;
 import com.bhicmspkg.Helper.JavascriptHelper;
 import com.bhicmspkg.Helper.LoggerHelper;
 import com.bhicmspkg.Helper.Uploadhelper;
+import com.bhicmspkg.Helper.WaitHelper;
 
 public class PurchaseItemMasterPage {
 	WebDriver driver;
@@ -61,6 +63,7 @@ public class PurchaseItemMasterPage {
 		@FindBy(xpath="//*[text()='browse file']")public WebElement browsefile;
 		@FindBy(xpath="//button[contains(text(),'Upload')]")public WebElement uploadbutton;
 		@FindBy(xpath="//a[text()='Import Purchase Item']")public WebElement importpurchaseitmbtn;
+		@FindBy(xpath = "//span[contains(text(),'browse file')]")public WebElement browsfile;
 		@FindBy(xpath = "//form[@id='service-form']//div//button[text()=' Upload ']")public WebElement uploadbtn;
 		
 		public void clicksettings()
@@ -70,6 +73,8 @@ public class PurchaseItemMasterPage {
 		}
 		public void clickpurchaseitems()
 		{
+			WaitHelper waith=new WaitHelper(driver);
+			waith.waitForElement(driver, Duration.ofSeconds(40), purchaseitemssettings);
 			this.purchaseitemssettings.click();
 			logger.info("--------click purchase items from settings menu----------------");
 		}
@@ -384,7 +389,24 @@ public class PurchaseItemMasterPage {
 			js.executeScript("arguments[0].click();", this.uploadbtn);
 			Thread.sleep(2000);
 		}	
+		public void clickbrowsfile() throws InterruptedException
+		{
+			JavascriptExecutor js=(JavascriptExecutor)driver;
+			js.executeScript("arguments[0].click();", this.browsfile);
+			Thread.sleep(2000);
+		}
 		
+		public void GetAllSpecification()
+		{
+			driver.findElement(By.id("//table//thead//td[8]//select[@id='Specification_specification']")).click();
+			
+			List<WebElement> specificationlst=driver.findElements(By.id("//table//thead//tr//td[8]//select[@id='Specification_specification']//option"));
+			for(int i=0;i<=specificationlst.size();i++)
+			{
+				String specificationtext=driver.findElement(By.id("//table//thead//tr//td[8]//select[@id='Specification_specification']//option['+i+']")).getText();
+				System.out.println("specifications are"+specificationtext);
+			}
+		}
 }
 
 
